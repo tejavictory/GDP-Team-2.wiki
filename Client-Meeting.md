@@ -7,15 +7,15 @@
 **Team-2 :**
 
 
-Sai Krishna Teja Kancharla<br/>
+Sai Krishna Teja Kancharla
 
-Preetham Potu<br/>
+Preetham Potu
 
-Karthik Reddy Muthyala<br/>
+Karthik Reddy Muthyala
 
-Mouni Krishna Atluri<br/>
+Mouni Krishna Atluri
 
-Mushafiq Fakki<br/>
+Mushafiq Fakki
 
 
 **Date:** 06/13/2019                
