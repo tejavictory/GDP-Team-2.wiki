@@ -23,7 +23,7 @@ Mushafiq Fakki
 
 **Meeting Start Time:** 12:20 PM
 
-**Agenda:** To discuss project with client
+**Agenda:** To discuss project requirements with client
 
 **Questions & Answers:**
 
