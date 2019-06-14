@@ -4,4 +4,4 @@ About the Developers page Link: [About the Developers](https://github.com/tejavi
 
 Usability Testing page Link: [Usability Testing](https://github.com/tejavictory/GDP-Team-2/blob/master/Usability-Testing.md)
 
-Client Meeting page Link: [Client Meeting](https://github.com/tejavictory/GDP-Team-2/wiki/Client Meeting)
+Client Meeting page Link: [Client Meeting](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Meeting)
