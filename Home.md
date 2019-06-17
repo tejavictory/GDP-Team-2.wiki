@@ -8,4 +8,4 @@ Client Meeting page Link: [Client Meeting](https://github.com/tejavictory/GDP-Te
 
 Problem Statement Page Link: [Problem Statement](https://github.com/tejavictory/GDP-Team-2/wiki/Problem-Statement)
 
-Functional Requirements Page Link: https://github.com/tejavictory/GDP-Team-2/wiki/Functional-Requirements
+Functional Requirements Page Link:[Functional Requirements] (https://github.com/tejavictory/GDP-Team-2/wiki/Functional-Requirements)
