@@ -1,1 +1,3 @@
-About:
+# Problem Statement
+
+Course surveys will be conducted for every course at the beginning and ending of a semester. For this purpose, in order to maintain the anonimity of the students, codewords are introduced. The current solution for this involves paying the Graduate Assistant to print unique keywords and distribute them to the students. These codewords must be remembered by them till the end of the course. But, it is hard to remember. So, they were asked to email the code to themselves. This is a hectic process.
