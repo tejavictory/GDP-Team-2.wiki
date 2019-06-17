@@ -6,4 +6,4 @@ Usability Testing page Link: [Usability Testing](https://github.com/tejavictory/
 
 Client Meeting page Link: [Client Meeting](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Meeting)
 
-Problem Statement Page Link: [Problem Statememt Page Link](https://github.com/tejavictory/GDP-Team-2/wiki/Problem_Statement)
+Problem Statement Page Link: [Problem Statememt](https://github.com/tejavictory/GDP-Team-2/wiki/Problem_Statement)
