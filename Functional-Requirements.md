@@ -21,7 +21,6 @@
 | 4.2  | The system SHALL allow student to see the published code word                                                                                                  |   |   |   |
 | 4.3  | The system SHALL display the code word for the student even during the end survey                                                                              |   |   |   |
 | 4.4  | The System SHOULD disable the set of code word which are already published.                                                                                    |   |   |   |
-|------|--------------------------------------------------------------------------------------------------|---|---|---|
 | 5    | Instructor Functional Requirements                                                               |   |   |   |
 | 5.1  | The system should be able to allow the instructor to select or create a course                   |   |   |   |
 | 5.2  | The system SHALL allow the instructor to write a course name while creating the course           |   |   |   |
