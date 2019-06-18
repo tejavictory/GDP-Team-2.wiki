@@ -31,6 +31,4 @@
 | 5.6  | The system SHALL allow the instructor to delete a course                                         |   |   |   |
 | 5.7  | The system SHALL allow the instructor to preview all courses which he has created                |   |   |   |
 | 5.8  | The system SHALL be able to preview students in a particular course                              |   |   |   |
-| 5.9  | The system SHOULD allow the instructor to view a particular set of code word                     |   |   |   |
-| 5.10 | The system SHALL allow the instructor add,delete and update a student in a specified course      |   |   |   |
-| 5.11 | The system SHALL allow the instructor to add,delete and update a code word from the code word set |   |   |   |
+| 5.9 | The system SHALL allow the instructor add,delete and update a student in a specified course      |   |   |   |
