@@ -1,3 +1,15 @@
+**Use Case 1: Sign Up**
+
+Title(Goal): Student, Instructor, and Admin can create an account 
+
+Primary Actor: Student, Admin or Instructor
+
+Scope: Northwest Missouri State University 
+
+Level: Primary task
+
+Story: Any Organization people can create an account by providing his/her credentials. These credentials are used for the future login into their account. 
+
 **Use Case:1 Sign in**
 
 Title(Goal): Student, Instructor, and Admin can use this page to login
