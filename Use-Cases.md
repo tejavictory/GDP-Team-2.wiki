@@ -10,6 +10,10 @@ Level: Primary task
 
 Story: Any Organization people can create an account by providing his/her credentials. These credentials are used for the future login into their account. 
 
+**Use case diagram**
+
+![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/use%20case%20sign%20up%20diagram.png)
+
 **Use Case 2: Sign In/Log In**
 
 Title(Goal): Student, Instructor, and admin must provide their credentials in order to login into the account.
