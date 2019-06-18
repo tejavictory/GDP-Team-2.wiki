@@ -14,6 +14,14 @@ Story: Student will log in with his/her credentials and enters into home page to
 
 Title(Goal): Student, Instructor, and admin can use the page.
 
+Primary Actor: Student, Instructor, Admin
+
+Scope: Northwest Missouri State University 
+
+Level: Secondary task
+
+Story: Student will log in with his/her credentials and enters into home page to check all the courses enrolled with the help of code word.
+
 **Use Case:3 Enter Codeword**
 
 Title(Goal): The codeword is assigned for the student if it's not assigned then he can obtain a codeword.
@@ -61,4 +69,18 @@ Story: Instructor can make changes in a course Structure add and drop classes fo
 
 Title(Goal): Admin monitors all the application. Admin can update, add ,delete the students.
 
+Primary Actor: Admin
+
+Scope: Northwest Missouri State University.
+
+Story:  Admin monitors all the application. Admin can update, add ,delete the students.
+
 Use Case:8 Deleting Inactivating Profiles
+
+Title(Goal): Admin can delete the students.
+
+Primary Actor: Admin
+
+Scope: Northwest Missouri State University.
+
+Story:  Admin monitors all the application. Admin can update, add , delete the students.
