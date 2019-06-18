@@ -58,6 +58,10 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:** The Admin or Instructor can create the codewords and these created codewords can be modified by them.
 
+#### Use case Daiagram
+
+![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/Modify%20Codewords.JPG)
+
 ### Use Case 5: Distribute Codewords
 
 **Title(Goal):** Instructor can distribute the created codewords randomly to their students.
