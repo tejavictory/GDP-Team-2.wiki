@@ -75,7 +75,7 @@ Scope: Northwest Missouri State University.
 
 Story:  Admin monitors all the application. Admin can update, add ,delete the students.
 
-Use Case:8 Deleting Inactivating Profiles
+**Use Case:8 Deleting Inactivating Profiles**
 
 Title(Goal): Admin can delete the students.
 
