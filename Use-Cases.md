@@ -10,17 +10,17 @@ Level: Primary task
 
 Story: Any Organization people can create an account by providing his/her credentials. These credentials are used for the future login into their account. 
 
-**Use Case:1 Sign in**
+**Use Case 2: Sign In/Log In**
 
-Title(Goal): Student, Instructor, and Admin can use this page to login
+Title(Goal): Student, Instructor, and admin must provide their credentials in order to login into the account.
 
-Primary Actor: Student
+Primary Actor: Student, Instructor, Admin
 
 Scope: Northwest Missouri State University 
 
 Level: Primary task
 
-Story: Student will log in with his/her credentials and enters into home page to check all the courses enrolled with the help of code word.
+Story: Any Organization people having login credentials can be able to login into the application by providing the valid email and password.
 
 **Use Case:2 Home Page**
 
