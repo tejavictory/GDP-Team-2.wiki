@@ -22,17 +22,17 @@ Level: Primary task
 
 Story: Any Organization people having login credentials can be able to login into the application by providing the valid email and password.
 
-**Use Case:2 Home Page**
+**Use Case 3: Reset Password**
 
-Title(Goal): Student, Instructor, and admin can use the page.
+Title(Goal): Student, Instructor, and Admin can reset their password
 
 Primary Actor: Student, Instructor, Admin
 
-Scope: Northwest Missouri State University 
+Scope: Northwest Missouri State University
 
 Level: Secondary task
 
-Story: Student will log in with his/her credentials and enters into home page to check all the courses enrolled with the help of code word.
+Story: If Student, Instructor or Admin forget the password, they can be able to change their password.
 
 **Use Case:3 Enter Codeword**
 
