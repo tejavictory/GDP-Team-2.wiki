@@ -74,6 +74,10 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:** The Instructor can be able to distribute the codewords to the students randomly. These codewords that are distributed are Unique and have no redundancy.
 
+#### Use Case Diagram
+
+![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/Distribute%20Codewords.JPG)
+
 ### Use Case 6: Logout
 
 **Title(Goal):** Student, Instructor, and Admin can log out from the account
