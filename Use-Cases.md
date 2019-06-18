@@ -10,7 +10,7 @@
 
 **Story:** Any Organization people can create an account by providing his/her credentials. These credentials are used for the future login into their account. 
 
-### Use case diagram
+#### Use case diagram
 
 ![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/use%20case%20sign%20up%20diagram.png)
 
@@ -26,7 +26,7 @@
 
 **Story:** Any Organization people having login credentials can be able to login into the application by providing the valid email and password.
 
-### Use case diagram
+#### Use case diagram
 
 ![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/use%20case%202.png)
 
@@ -41,6 +41,10 @@ Primary Actor: Student, Instructor, Admin
 **Level:** Secondary task
 
 **Story:** If Student, Instructor or Admin forget the password, they can be able to change their password.
+
+#### Use case diagram
+
+![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/Reset%20Password.JPG)
 
 ### Use Case 4: Modify(Add/Delete/Edit) Codewords
 
