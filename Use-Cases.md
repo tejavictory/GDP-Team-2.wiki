@@ -98,3 +98,13 @@ Primary Actor: Admin
 Scope: Northwest Missouri State University.
 
 Story:  Admin monitors all the application. Admin can update, add , delete the students.
+
+**Use Case:9 Instructor Approvals**
+
+Title(Goal): Admin can approve the instructors and provide them with their rights.
+
+Primary Actor: Admin
+
+Scope: Northwest Missouri State University.
+
+Story: Admin can update, add , delete the instructors or their permissions.
