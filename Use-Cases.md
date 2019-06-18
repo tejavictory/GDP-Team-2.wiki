@@ -46,15 +46,17 @@ Level: Primary task
 
 Story: The Admin or Instructor can create the codewords and these created codewords can be modified by them.
 
-**Use Case:4 Obtains new Codeword**
+**Use Case 5: Distribute Codewords**
 
-Title(Goal): Student can get this access.
+Title(Goal): Instructor can distribute the created codewords randomly to their students.
 
-Primary Actor: Student.
+Primary Actor: Instructor
 
-Scope: Student at Northwest Missouri State University.
+Scope: Northwest Missouri State University
 
-Story: If suppose student cant access or doesn't have any codeword he can obtain the keyword.
+Level: Primary task
+
+Story: The Instructor can be able to distribute the codewords to the students randomly. These codewords that are distributed are Unique and have no redundancy.
 
 **Use Case:5 Uploading new codewords**
 
