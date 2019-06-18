@@ -26,6 +26,10 @@ Level: Primary task
 
 Story: Any Organization people having login credentials can be able to login into the application by providing the valid email and password.
 
+**Use case diagram**
+
+![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/use%20case%202.png)
+
 **Use Case 3: Reset Password**
 
 Title(Goal): Student, Instructor, and Admin can reset their password
