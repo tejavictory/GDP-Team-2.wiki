@@ -4,7 +4,7 @@ Title(Goal): Student, Instructor, and Admin can create an account
 
 Primary Actor: Student, Admin or Instructor
 
-Scope: Northwest Missouri State University 
+Scope: Organization 
 
 Level: Primary task
 
@@ -20,7 +20,7 @@ Title(Goal): Student, Instructor, and admin must provide their credentials in or
 
 Primary Actor: Student, Instructor, Admin
 
-Scope: Northwest Missouri State University 
+Scope: Organization 
 
 Level: Primary task
 
@@ -36,7 +36,7 @@ Title(Goal): Student, Instructor, and Admin can reset their password
 
 Primary Actor: Student, Instructor, Admin
 
-Scope: Northwest Missouri State University
+Scope: Organization 
 
 Level: Secondary task
 
@@ -48,7 +48,7 @@ Title(Goal): Instructor or Admin can add, delete or edit the codewords
 
 Primary Actor: Instructor, Admin
 
-Scope: Northwest Missouri State University
+Scope: Organization 
 
 Level: Primary task
 
@@ -60,7 +60,7 @@ Title(Goal): Instructor can distribute the created codewords randomly to their s
 
 Primary Actor: Instructor
 
-Scope: Northwest Missouri State University
+Scope: Organization 
 
 Level: Primary task
 
@@ -72,7 +72,7 @@ Title(Goal): Student, Instructor, and Admin can log out from the account
 
 Primary Actor: Instructor, Student and Admin
 
-Scope: Northwest Missouri State University
+Scope: Organization 
 
 Level: Secondary level
 
@@ -85,7 +85,7 @@ Title(Goal): Admin monitors all the application. Admin can update, add ,delete t
 
 Primary Actor: Admin
 
-Scope: Northwest Missouri State University.
+Scope: Organization 
 
 Story:  Admin monitors all the application. Admin can update, add ,delete the students.
 
@@ -95,7 +95,7 @@ Title(Goal): Admin can delete the students.
 
 Primary Actor: Admin
 
-Scope: Northwest Missouri State University.
+Scope: Organization 
 
 Story:  Admin monitors all the application. Admin can update, add , delete the students.
 
@@ -105,7 +105,7 @@ Title(Goal): Admin can approve the instructors and provide them with their right
 
 Primary Actor: Admin
 
-Scope: Northwest Missouri State University.
+Scope: Organization 
 
 Story: Admin can update, add , delete the instructors or their permissions.
 
@@ -115,7 +115,7 @@ Title(Goal): Students can view the codeword.
 
 Primary Actor: Student
 
-Scope: Northwest Missouri State University.
+Scope: Organization 
 
 Story: Students can see the codeword for the particular course.
 
@@ -125,6 +125,6 @@ Title(Goal): Instructors add students.
 
 Primary Actor: Instructor
 
-Scope: Northwest Missouri State University.
+Scope: Organization 
 
 Story: Instructors can add students to any course they involve in.
