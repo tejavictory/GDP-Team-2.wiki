@@ -58,26 +58,18 @@ Level: Primary task
 
 Story: The Instructor can be able to distribute the codewords to the students randomly. These codewords that are distributed are Unique and have no redundancy.
 
-**Use Case:5 Uploading new codewords**
+**Use Case 6: Logout**
 
-Title(Goal): Instructor can get this access.
+Title(Goal): Student, Instructor, and Admin can log out from the account
 
-Primary Actor: Instructor
+Primary Actor: Instructor, Student and Admin
 
-Scope: Instructor at NortWest Missouri State University.
+Scope: Northwest Missouri State University
 
-Story: Instructor can upload the codewords for every semester as it should be unique.
+Level: Secondary level
 
+Story: The Login user(Student/instructor/Admin) can log out from the application after the completion of work each time.
 
-**Use Case:6 Add or drop classes**
-
-Title(Goal): Instructor can access.
-
-Primary Actor: Instructor.
-
-Scope: Instructor at Northwest Missouri State University.
-
-Story: Instructor can make changes in a course Structure add and drop classes for students  
 
 **Use Case:7 Admin monitoring**
 
