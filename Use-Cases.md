@@ -118,3 +118,13 @@ Primary Actor: Student
 Scope: Northwest Missouri State University.
 
 Story: Students can see the codeword for the particular course.
+
+**Use Case:11 Adding Students**
+
+Title(Goal): Instructors add students.
+
+Primary Actor: Instructor
+
+Scope: Northwest Missouri State University.
+
+Story: Instructors can add students to any course they involve in.
