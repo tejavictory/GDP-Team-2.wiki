@@ -21,3 +21,16 @@
 | 4.2  | The system SHALL allow student to see the published code word                                                                                                  |   |   |   |
 | 4.3  | The system SHALL display the code word for the student even during the end survey                                                                              |   |   |   |
 | 4.4  | The System SHOULD disable the set of code word which are already published.                                                                                    |   |   |   |
+|------|--------------------------------------------------------------------------------------------------|---|---|---|
+| 5    | Instructor Functional Requirements                                                               |   |   |   |
+| 5.1  | The system should be able to allow the instructor to select or create a course                   |   |   |   |
+| 5.2  | The system SHALL allow the instructor to write a course name while creating the course           |   |   |   |
+| 5.3  | The system SHALL allow the user to select a code word set                                        |   |   |   |
+| 5.4  | The system SHOULD  be able to assign default 4 months course duration from current date          |   |   |   |
+| 5.5  | The system SHALL allow the instructor to provide a list of selected students                     |   |   |   |
+| 5.6  | The system SHALL allow the instructor to delete a course                                         |   |   |   |
+| 5.7  | The system SHALL allow the instructor to preview all courses which he has created                |   |   |   |
+| 5.8  | The system SHALL be able to preview students in a particular course                              |   |   |   |
+| 5.9  | The system SHOULD allow the instructor to view a particular set of code word                     |   |   |   |
+| 5.10 | The system SHALL allow the instructor add,delete and update a student in a specified course      |   |   |   |
+| 5.11 | The system SHALL allow the instructor to add,delete and update a code word from the code word set |   |   |   |
