@@ -108,3 +108,13 @@ Primary Actor: Admin
 Scope: Northwest Missouri State University.
 
 Story: Admin can update, add , delete the instructors or their permissions.
+
+**Use Case:10 Codeword visibility**
+
+Title(Goal): Students can view the codeword.
+
+Primary Actor: Student
+
+Scope: Northwest Missouri State University.
+
+Story: Students can see the codeword for the particular course.
