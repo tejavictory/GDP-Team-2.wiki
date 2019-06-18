@@ -34,17 +34,17 @@ Level: Secondary task
 
 Story: If Student, Instructor or Admin forget the password, they can be able to change their password.
 
-**Use Case:3 Enter Codeword**
+**Use Case 4: Modify(Add/Delete/Edit) Codewords**
 
-Title(Goal): The codeword is assigned for the student if it's not assigned then he can obtain a codeword.
+Title(Goal): Instructor or Admin can add, delete or edit the codewords
 
-Primary Actor: Student 
+Primary Actor: Instructor, Admin
 
-Scope: Instructor and admin Northwest Missouri State University
+Scope: Northwest Missouri State University
 
-Level: Secondary Task
+Level: Primary task
 
-Story: Instructor(can add, delete and Update the codewords for every semester).Student(can only access the codewords)
+Story: The Admin or Instructor can create the codewords and these created codewords can be modified by them.
 
 **Use Case:4 Obtains new Codeword**
 
