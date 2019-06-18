@@ -90,6 +90,10 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:** The Login user(Student/instructor/Admin) can log out from the application after the completion of work each time.
 
+#### Use Case Diagram
+
+!["Use case Diagram"](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/Logout.JPG)
+
 
 ### Use Case:7 Admin monitoring
 
