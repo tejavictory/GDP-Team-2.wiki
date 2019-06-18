@@ -1,130 +1,130 @@
-**Use Case 1: Sign Up**
+### Use Case 1: Sign Up
 
-Title(Goal): Student, Instructor, and Admin can create an account 
+**Title(Goal):** Student, Instructor, and Admin can create an account 
 
-Primary Actor: Student, Admin or Instructor
+**Primary Actor:** Student, Admin or Instructor
 
-Scope: Organization 
+**Scope:** Organization 
 
-Level: Primary task
+**Level:** Primary task
 
-Story: Any Organization people can create an account by providing his/her credentials. These credentials are used for the future login into their account. 
+**Story:** Any Organization people can create an account by providing his/her credentials. These credentials are used for the future login into their account. 
 
-**Use case diagram**
+### Use case diagram
 
 ![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/use%20case%20sign%20up%20diagram.png)
 
-**Use Case 2: Sign In/Log In**
+### Use Case 2: Sign In/Log In
 
-Title(Goal): Student, Instructor, and admin must provide their credentials in order to login into the account.
+**Title(Goal):** Student, Instructor, and admin must provide their credentials in order to login into the account.
 
-Primary Actor: Student, Instructor, Admin
+**Primary Actor:** Student, Instructor, Admin
 
-Scope: Organization 
+**Scope:** Organization 
 
-Level: Primary task
+**Level:** Primary task
 
-Story: Any Organization people having login credentials can be able to login into the application by providing the valid email and password.
+**Story:** Any Organization people having login credentials can be able to login into the application by providing the valid email and password.
 
-**Use case diagram**
+### Use case diagram
 
 ![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/use%20case%202.png)
 
-**Use Case 3: Reset Password**
+### Use Case 3: Reset Password
 
-Title(Goal): Student, Instructor, and Admin can reset their password
+**Title(Goal):** Student, Instructor, and Admin can reset their password
 
 Primary Actor: Student, Instructor, Admin
 
-Scope: Organization 
+**Scope:** Organization 
 
-Level: Secondary task
+**Level:** Secondary task
 
-Story: If Student, Instructor or Admin forget the password, they can be able to change their password.
+**Story:** If Student, Instructor or Admin forget the password, they can be able to change their password.
 
-**Use Case 4: Modify(Add/Delete/Edit) Codewords**
+### Use Case 4: Modify(Add/Delete/Edit) Codewords
 
-Title(Goal): Instructor or Admin can add, delete or edit the codewords
+**Title(Goal):** Instructor or Admin can add, delete or edit the codewords
 
-Primary Actor: Instructor, Admin
+**Primary Actor:** Instructor, Admin
 
-Scope: Organization 
+**Scope:** Organization 
 
-Level: Primary task
+**Level:** Primary task
 
-Story: The Admin or Instructor can create the codewords and these created codewords can be modified by them.
+**Story:** The Admin or Instructor can create the codewords and these created codewords can be modified by them.
 
-**Use Case 5: Distribute Codewords**
+### Use Case 5: Distribute Codewords
 
-Title(Goal): Instructor can distribute the created codewords randomly to their students.
+**Title(Goal):** Instructor can distribute the created codewords randomly to their students.
 
-Primary Actor: Instructor
+**Primary Actor:** Instructor
 
-Scope: Organization 
+**Scope:** Organization 
 
-Level: Primary task
+**Level:** Primary task
 
-Story: The Instructor can be able to distribute the codewords to the students randomly. These codewords that are distributed are Unique and have no redundancy.
+**Story:** The Instructor can be able to distribute the codewords to the students randomly. These codewords that are distributed are Unique and have no redundancy.
 
-**Use Case 6: Logout**
+### Use Case 6: Logout
 
-Title(Goal): Student, Instructor, and Admin can log out from the account
+**Title(Goal):** Student, Instructor, and Admin can log out from the account
 
-Primary Actor: Instructor, Student and Admin
+**Primary Actor:** Instructor, Student and Admin
 
-Scope: Organization 
+**Scope:** Organization 
 
-Level: Secondary level
+**Level:** Secondary level
 
-Story: The Login user(Student/instructor/Admin) can log out from the application after the completion of work each time.
+**Story:** The Login user(Student/instructor/Admin) can log out from the application after the completion of work each time.
 
 
-**Use Case:7 Admin monitoring**
+### Use Case:7 Admin monitoring
 
-Title(Goal): Admin monitors all the application. Admin can update, add ,delete the students.
+**Title(Goal):** Admin monitors all the application. Admin can update, add ,delete the students.
 
-Primary Actor: Admin
+**Primary Actor:** Admin
 
-Scope: Organization 
+**Scope:** Organization 
 
-Story:  Admin monitors all the application. Admin can update, add ,delete the students.
+**Story:**  Admin monitors all the application. Admin can update, add ,delete the students.
 
-**Use Case:8 Deleting Inactivating Profiles**
+### Use Case:8 Deleting Inactivating Profiles
 
-Title(Goal): Admin can delete the students.
+**Title(Goal):** Admin can delete the students.
 
-Primary Actor: Admin
+**Primary Actor:** Admin
 
-Scope: Organization 
+**Scope:** Organization 
 
-Story:  Admin monitors all the application. Admin can update, add , delete the students.
+**Story:**  Admin monitors all the application. Admin can update, add , delete the students.
 
-**Use Case:9 Instructor Approvals**
+### Use Case:9 Instructor Approvals
 
-Title(Goal): Admin can approve the instructors and provide them with their rights.
+**Title(Goal):** Admin can approve the instructors and provide them with their rights.
 
-Primary Actor: Admin
+**Primary Actor:** Admin
 
-Scope: Organization 
+**Scope:** Organization 
 
-Story: Admin can update, add , delete the instructors or their permissions.
+**Story:** Admin can update, add , delete the instructors or their permissions.
 
-**Use Case:10 Codeword visibility**
+### Use Case:10 Codeword visibility
 
-Title(Goal): Students can view the codeword.
+**Title(Goal):** Students can view the codeword.
 
-Primary Actor: Student
+**Primary Actor:** Student
 
-Scope: Organization 
+**Scope:** Organization 
 
-Story: Students can see the codeword for the particular course.
+**Story:** Students can see the codeword for the particular course.
 
-**Use Case:11 Adding Students**
+### Use Case:11 Adding Students
 
-Title(Goal): Instructors add students.
+**Title(Goal):** Instructors add students.
 
-Primary Actor: Instructor
+**Primary Actor:** Instructor
 
-Scope: Organization 
+**Scope:** Organization 
 
-Story: Instructors can add students to any course they involve in.
+**Story:** Instructors can add students to any course they involve in.
