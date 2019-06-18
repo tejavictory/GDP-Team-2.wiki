@@ -16,3 +16,8 @@
 | 3.2  | The system SHALL ask the user to enter email in order to retrieve the old account.                                                                            |   |   |   |
 | 3.3  | The system SHALL send a link to email in order to retrieve the account.                                                                                       |   |   |   |
 | 3.4  | The system SHALL allow user to create a new password and allow login                                                                                          |   |   |   |
+| 4    | Functional Requirements for Student                                                                                                                           |   |   |   |
+| 4.1  | The system WILL display the courses registered by the student                                                                                                 |   |   |   |
+| 4.2  | The system SHALL allow student to see the published code word                                                                                                  |   |   |   |
+| 4.3  | The system SHALL display the code word for the student even during the end survey                                                                              |   |   |   |
+| 4.4  | The System SHOULD disable the set of code word which are already published.                                                                                    |   |   |   |
