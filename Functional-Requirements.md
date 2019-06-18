@@ -32,3 +32,6 @@
 | 5.7  | The system SHALL allow the instructor to preview all courses which he has created                |   |   |   |
 | 5.8  | The system SHALL be able to preview students in a particular course                              |   |   |   |
 | 5.9 | The system SHALL allow the instructor add,delete and update a student in a specified course      |   |   |   |
+| 6    |  Functional Requirements of Admin                                                                                  |   |   |   |
+| 6.1  | The system SHOULD be able to allow the admin to add,update and delete the user which can be instructor or student  |   |   |   |
+| 6.2  | The system SHALL allow the users to get admin rights from the admin.                                               |   |   |   |
