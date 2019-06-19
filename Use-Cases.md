@@ -97,13 +97,13 @@ Primary Actor: Student, Instructor, Admin
 
 ### Use Case:7 Admin monitoring
 
-**Title(Goal):** Admin monitors all the application. Admin can update, add ,delete the students.
+**Title(Goal):** Admin monitors all the application.
 
 **Primary Actor:** Admin
 
 **Scope:** Organization 
 
-**Story:**  Admin monitors all the application. Admin can update, add ,delete the students.
+**Story:**  Admin can add, delete, update the users.
 
 ### Use Case:8 Instructor Approvals
 
