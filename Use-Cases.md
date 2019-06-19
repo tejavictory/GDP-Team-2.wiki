@@ -108,6 +108,7 @@ Primary Actor: Student, Instructor, Admin
 #### Use Case Diagram
 
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/usecase%20for%20admin.png)
+
 ### Use Case:8 Instructor Approvals
 
 **Title(Goal):** Admin can approve the instructors and provide them with their rights.
@@ -117,6 +118,10 @@ Primary Actor: Student, Instructor, Admin
 **Scope:** Organization 
 
 **Story:** Admin can update, add, delete the instructors or their permissions.
+
+#### Use Case Diagram
+
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/Insstructor%20Approvals.JPG)
 
 ### Use Case:9 Codeword visibility
 
