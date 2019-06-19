@@ -105,17 +105,7 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:**  Admin monitors all the application. Admin can update, add ,delete the students.
 
-### Use Case:8 Deleting Inactivating Profiles
-
-**Title(Goal):** Admin can delete the students.
-
-**Primary Actor:** Admin
-
-**Scope:** Organization 
-
-**Story:**  Admin monitors all the application. Admin can update, add , delete the students.
-
-### Use Case:9 Instructor Approvals
+### Use Case:8 Instructor Approvals
 
 **Title(Goal):** Admin can approve the instructors and provide them with their rights.
 
@@ -123,9 +113,9 @@ Primary Actor: Student, Instructor, Admin
 
 **Scope:** Organization 
 
-**Story:** Admin can update, add , delete the instructors or their permissions.
+**Story:** Admin can update, add, delete the instructors or their permissions.
 
-### Use Case:10 Codeword visibility
+### Use Case:9 Codeword visibility
 
 **Title(Goal):** Students can view the codeword.
 
@@ -135,7 +125,7 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:** Students can see the codeword for the particular course.
 
-### Use Case:11 Adding Students
+### Use Case:10 Adding Students
 
 **Title(Goal):** Instructors add students.
 
