@@ -133,6 +133,10 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:** Students can see the codeword for the particular course.
 
+#### Use Case Diagram
+
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/codeword_visibility.jfif)
+
 ### Use Case:10 Adding Students
 
 **Title(Goal):** Instructors add students.
