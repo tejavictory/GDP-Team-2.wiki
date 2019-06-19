@@ -146,3 +146,7 @@ Primary Actor: Student, Instructor, Admin
 **Scope:** Organization 
 
 **Story:** Instructors can add students to any course they involve in.
+
+#### Use Case Diagram
+
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/addingStudents.jfif)
