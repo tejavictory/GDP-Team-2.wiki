@@ -105,6 +105,9 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:**  Admin can add, delete, update the users.
 
+#### Use Case Diagram
+
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/usecase%20for%20admin.png)
 ### Use Case:8 Instructor Approvals
 
 **Title(Goal):** Admin can approve the instructors and provide them with their rights.
