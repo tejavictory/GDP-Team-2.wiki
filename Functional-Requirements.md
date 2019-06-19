@@ -44,11 +44,7 @@
 | 6.1  | The system SHOULD be able to allow the admin to add, update and delete the user which can be an instructor or student  
 |   |   |   |
 | 6.2  | The system SHALL allow the users to get admin rights from the admin.                                               |   |   |   |
-| **7**    | **Admin Functional Requirements**                                                               
+| 6.3  | The system SHALL add/delete/update the students                                                  
 |   |   |   |
-| 7.1  | The system SHALL add/delete/update the students                                                  
-|   |   |   |
-| 7.2  | The system SHALL permit the admin to give educator consent                                       
-|   |   |   |
-| 7.3  | The system SHALL allow the admin  to add/delete or update   codewords                                         
+| 6.4  | The system SHALL permit the admin to give educator consent                                       
 |   |   |   |
