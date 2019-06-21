@@ -28,11 +28,13 @@ Mushafiq Fakki
 
 **10:30 Team:** Can admin get notified when student registered?  
 
-**10:31 Client:** No. Admin should not register the student. Instructor should take responsibility of students registrations.
+**10:31 Client:** No. Admin should not register the student. Instructor should take responsibility of students 
+
+registrations.
 
 **10:32 Team:** Can admin get notified when Instructor registered?  
 
-**10:33 Client:**Yes. Admin can approve or reject the instructor when the instructor registered.
+**10:33 Client:** Yes. Admin can approve or reject the instructor when the instructor registered.
 
 **10:34 Team:** Are the roles of admin and instructor are same? 
 
@@ -54,7 +56,9 @@ reject an instructor.
 
 **10:45 Team:** Can a user register with more than one email address? 
 
-**10:47 Client:**No. Every user must register with their own individual account and should not have more than one account.
+**10:47 Client:** No. Every user must register with their own individual account and should not have more than one 
+
+account.
 
 **10:50 Team:** Where survey links should be displayed?  
 
@@ -62,4 +66,4 @@ reject an instructor.
 
 **10:53 Team:** What is the recommended data model? Can we use mongo db?
 
-**10:54 Client:**You can use any data model. I am not particular about that.
+**10:54 Client:** You can use any data model. I am not particular about that.
