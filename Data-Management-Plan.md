@@ -1,0 +1,4 @@
+|   | Data Management Plan |   |   |   |
+|---|----------------------|---|---|---|
+|   |  Iteration 1         |   |   |   |
+|   | Introduction         |   |   |   |
