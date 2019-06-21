@@ -10,6 +10,8 @@ Client Meeting page Link:
 
 - [Client Meeting 2](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Meeting-2)
 
+- [Client Meeting on Sketches](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Meeting-on-Sketches)
+
 
 Problem Statement Page Link: [Problem Statement](https://github.com/tejavictory/GDP-Team-2/wiki/Problem-Statement)
 
