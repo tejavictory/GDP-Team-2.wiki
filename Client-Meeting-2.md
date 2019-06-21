@@ -1,10 +1,10 @@
-**Client :** Dr.Charles Hoot
+** Client:** Dr.Charles Hoot
 
 
-**Advisor :** Dr.Nathan Eloe
+** Advisor:** Dr.Nathan Eloe
 
 
-**Team-2 :**
+** Team-2:**
 
 
 Sai Krishna Teja Kancharla
@@ -26,9 +26,9 @@ Mushafiq Fakki
 
 **Questions & Answers:**
 
-**10:30 Team:** Can admin get notified when student registered?  
+**10:30 Team:** Can admin get notified when the student registered?  
 
-**10:31 Client:** No. Admin should not register the student. Instructor should take responsibility of students 
+**10:31 Client:** No. Admin should not register the student. The instructor should take responsibility of students 
 
 registrations.
 
@@ -38,7 +38,7 @@ registrations.
 
 **10:34 Team:** Are the roles of admin and instructor are same? 
 
-**10:35 Client:** No. Admin role is different from instructor. Admin has special privileges such that admin can approve or 
+**10:35 Client:** No. The admin role is different from the instructor. Admin has special privileges such that admin can approve or 
 
 reject an instructor. 
 
@@ -48,7 +48,7 @@ reject an instructor.
 
 **10:40 Team:** Do we need to set an expiry date for the codewords or can we use delete option for the codewords?  
 
-**10:41 Client:** No. Codewords need not to be expired unless there are any problems associated with the codewords. Codewords can be re-used for other courses as well.
+**10:41 Client:** No. Codewords need not be expired unless there are any problems associated with the codewords. Codewords can be re-used for other courses as well.
 
 **10:43 Team:** Can an instructor be a student?
 
@@ -62,8 +62,10 @@ account.
 
 **10:50 Team:** Where survey links should be displayed?  
 
-**10:52 Client:** They can be located at dashboard of Instructor and student.
+**10:52 Client:** They can be located at the dashboard of Instructor and student.
 
-**10:53 Team:** What is the recommended data model? Can we use mongo db?
+**10:53 Team:** What is the recommended data model? Can we use Mongo DB?
 
 **10:54 Client:** You can use any data model. I am not particular about that.
+
+**Meeting End Time:** 10:55 AM
