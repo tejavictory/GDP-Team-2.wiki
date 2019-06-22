@@ -13,6 +13,13 @@ codewordset_name
 **codeword:** codewordset_name, email_address
 
 **CourseStudent:** email_address, course_name, codeword_hidden
+
+## Data Security
+
+1. Before storing user details into database user is verified by email verification.
+2. User details are stored in database securely.
+3. Admin and Instructor are restricted to view student codeword.
+
  
 
 
