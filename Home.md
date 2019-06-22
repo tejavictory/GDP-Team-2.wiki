@@ -20,3 +20,5 @@ Functional Requirements Page Link: [Functional Requirements](https://github.com/
 Use Cases Link: [Use Cases](https://github.com/tejavictory/GDP-Team-2/wiki/Use-Cases)
 
 Sketches Link: [Sketches](https://github.com/tejavictory/GDP-Team-2/wiki/Sketches)
+
+Data Management Plan Link: [Data Management Plan](https://github.com/tejavictory/GDP-Team-2/wiki/Data-Management-Plan)
