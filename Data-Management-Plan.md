@@ -4,21 +4,105 @@
 
 We are going to store the data as follows:
 
-**User:** email_address, password, first_name, last_name, role.
+**User info:** email_address, password, first_name, last_name, role.
 
-**Course:** course_name, pre_survey_link, post_survey_link, email_address, start_date, end_date, email_address, 
+**Course info:** course_name, pre_survey_link, post_survey_link, Stu_email_address, start_date, end_date, codewordset_name
 
-codewordset_name
+**Codeword info:** codewordset_name, Ins_email_address
 
-**codeword:** codewordset_name, email_address
+**CourseStudent info:** Ins_email_address, Stu_email_address, course_name, codeword_hidden
 
-**CourseStudent:** email_address, course_name, codeword_hidden
-
-## Data Security
+## Data Security:
 
 1. Before storing user details into database user is verified by email verification.
 2. User details are stored in database securely.
 3. Admin and Instructor are restricted to view student codeword.
+
+## Data storage: 
+
+Based on usage of data in the application we prefer to use non-relational database called MongoDB.
+
+## Example Document
+
+**User info document**
+
+[
+
+  {
+ 
+   stu_email_address: 'S533713@nwmissouri.edu',
+   
+   password: [encrypted, hidden],
+  
+   first_name: 'Preetham',
+   
+   last_name: 'Potu',
+   
+   role: 'student'
+ 
+  }
+
+]
+
+**Course info document**
+
+[
+
+  {
+ 
+   course_name: 'GDP-1',
+   
+   pre_survey_link: http://surveyMONKEY.com/12
+  
+   post_survey_link: http://surveyMONKEY.com/13
+   
+   stu_email_address: S533713@nwmissouri.edu
+   
+   start_date: '2019-06-21T00:00:00',
+   
+   end_date: '2019-10-21T00:00:00',
+
+   codewordset_name: 'Large Set'
+ 
+  }
+
+]
+
+**Codeword info document**
+
+[
+
+  {
+   
+   codewordset_name: 'Large Set',
+
+   Ins_email_address: 'nathane@nwmissouri.edu'
+ 
+  }
+
+]
+
+**CourseStudent info document**
+
+[
+
+  {
+   
+   Ins_email_address: 'nathane@nwmissouri.edu',
+
+   stu_email_address: S533713@nwmissouri.edu,
+
+   course_name: 'GDP-1',
+
+   codeword_hidden: true
+
+  }
+
+]
+
+
+
+
 
  
 
