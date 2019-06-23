@@ -10,7 +10,7 @@ We are going to store the data as follows:
 
 **Codewords Information:** Codeword Set ID, Type, Creator
 
-**CourseStudent Information:** Course ID, User ID, Codeword Set ID
+**User Course Information:** Course ID, User ID, Codeword Set ID
 
 **Role:** Role ID, Role Name
 
