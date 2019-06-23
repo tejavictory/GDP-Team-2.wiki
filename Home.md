@@ -1,24 +1,20 @@
 # GDP-Team-2
 
-About the Developers page Link: [About the Developers](https://github.com/tejavictory/GDP-Team-2/wiki/About-the-Developers)
+### Project Information
 
-Usability Testing page Link: [Usability Testing](https://github.com/tejavictory/GDP-Team-2/wiki/Usability-Testing)
+- [About the Developers](https://github.com/tejavictory/GDP-Team-2/wiki/About-the-Developers)
+- [Usability Testing](https://github.com/tejavictory/GDP-Team-2/wiki/Usability-Testing)
+- [Problem Statement](https://github.com/tejavictory/GDP-Team-2/wiki/Problem-Statement)
 
-Client Meeting page Link: 
+### Client Meetings: 
 
-- [Client Meeting](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Meeting)
+- [Client Meeting June 13, 2019](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Meeting)
+- [Client Meeting June 20, 2019](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Meeting-2)
+- [Client Meeting on Sketches June 20, 2019](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Meeting-on-Sketches)
 
-- [Client Meeting 2](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Meeting-2)
+### Design:
 
-- [Client Meeting on Sketches](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Meeting-on-Sketches)
-
-
-Problem Statement Page Link: [Problem Statement](https://github.com/tejavictory/GDP-Team-2/wiki/Problem-Statement)
-
-Functional Requirements Page Link: [Functional Requirements](https://github.com/tejavictory/GDP-Team-2/wiki/Functional-Requirements)
-
-Use Cases Link: [Use Cases](https://github.com/tejavictory/GDP-Team-2/wiki/Use-Cases)
-
-Sketches Link: [Sketches](https://github.com/tejavictory/GDP-Team-2/wiki/Sketches)
-
-Data Management Plan Link: [Data Management Plan](https://github.com/tejavictory/GDP-Team-2/wiki/Data-Management-Plan)
+- [Functional Requirements](https://github.com/tejavictory/GDP-Team-2/wiki/Functional-Requirements)
+- [Use Cases](https://github.com/tejavictory/GDP-Team-2/wiki/Use-Cases)
+- [Sketches](https://github.com/tejavictory/GDP-Team-2/wiki/Sketches)
+- [Data Management Plan](https://github.com/tejavictory/GDP-Team-2/wiki/Data-Management-Plan)
