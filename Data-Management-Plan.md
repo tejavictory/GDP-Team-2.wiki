@@ -4,7 +4,7 @@
 
 We are going to store the data as follows:
 
-**User Information:** Email, Password, Last Name, First Name, Role
+**User Information:** Email, Password, Last Name, First Name, Role (Users include Students, Instructors and Admins)
 
 **Course Information:** Course Name, Start Date, End Date, Pre Survey Link, Post Survey Link, Codeword Set
 
@@ -12,7 +12,7 @@ We are going to store the data as follows:
 
 **CourseStudent Information:** Course ID, User ID, Codeword Set ID
 
-**Admin Information:** Admin ID, Admin Email, Admin Password
+**Role:** Role ID, Role Name
 
 ## Data Security (Initial Plan):
  
