@@ -115,3 +115,19 @@ Based on the usage of data in the application, we prefer to use a non-relational
   }
 
 ]
+
+## Specific roles cannot see:
+
+**Instructor restrictions:**
+
+* The instructor cannot see the students assigned code word and also not allowed to see the students whether they taken code word or not.
+* The instructor cannot see other instructors activities like their code word set, students enrolled for their corse.  
+
+**Student restrictions:**
+
+* Student cannot see other students code words.
+* Students cannot see the code word set assigned to the course.
+* Student cannot see the instructor activities until they get access.
+
+## ER Diagram:
+
