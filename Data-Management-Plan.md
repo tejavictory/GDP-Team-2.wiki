@@ -12,15 +12,17 @@ We are going to store the data as follows:
 
 **CourseStudent info:** Ins_email_address, Stu_email_address, course_name, codeword_hidden
 
+**Admin info:** admin_id, admin_email_address, admin_password
+
 ## Data Security:
 
-1. Before storing user details into database user is verified by email verification.
-2. User details are stored in database securely.
+1. Before storing user details into a database user is authenticated by email verification.
+2. User details are stored in database securely using encryption.
 3. Admin and Instructor are restricted to view student codeword.
 
 ## Data storage: 
 
-Based on usage of data in the application we prefer to use non-relational database called MongoDB.
+Based on the usage of data in the application, we prefer to use a non-relational database called MongoDB.
 
 ## Example Document
 
@@ -100,10 +102,16 @@ Based on usage of data in the application we prefer to use non-relational databa
 
 ]
 
+**admin info document:**
 
+[
+ {
+   admin_id: '1',
 
+   admin_email_address: 'admin@gmail.com',
 
+   admin_password: '*********'
 
- 
+  }
 
-
+]
