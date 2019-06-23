@@ -26,96 +26,45 @@ Based on the usage of data in the application, we prefer to use a non-relational
 
 ## Example Document
 
-**User info document**
-
 ```
-
+**User info document**
 [
-
-  {
- 
-   stu_email_address: 'S533713@nwmissouri.edu',
-   
-   password: [encrypted, hidden],
-  
-   first_name: 'Preetham',
-   
-   last_name: 'Potu',
-   
-   role: 'student'
- 
+  { 
+   email: 'S533713@nwmissouri.edu',   
+   password: [encrypted, hidden],  
+   first_name: 'Preetham',   
+   last_name: 'Potu',   
+   role: 'student' 
   }
-
 ]
 
 **Course info document**
-
 [
-
-  {
- 
-   course_name: 'GDP-1',
-   
-   pre_survey_link: http://surveyMONKEY.com/12
-  
-   post_survey_link: http://surveyMONKEY.com/13
-   
-   stu_email_address: S533713@nwmissouri.edu
-   
-   start_date: '2019-06-21T00:00:00',
-   
+  { 
+   course_name: 'GDP-1',   
+   pre_survey_link: http://surveyMONKEY.com/12  
+   post_survey_link: http://surveyMONKEY.com/13      
+   start_date: '2019-06-21T00:00:00',   
    end_date: '2019-10-21T00:00:00',
-
-   codewordset_name: 'Large Set'
- 
+   codewordset_name: 'Set L1' 
   }
-
 ]
 
 **Codeword info document**
-
 [
-
-  {
-   
+  {   
    codewordset_name: 'Large Set',
-
-   Ins_email_address: 'nathane@nwmissouri.edu'
- 
+   createdBy: 'instructorabc@gmail.com' 
   }
-
 ]
 
 **CourseStudent info document**
-
 [
-
-  {
-   
-   Ins_email_address: 'nathane@nwmissouri.edu',
-
-   stu_email_address: S533713@nwmissouri.edu,
-
+  {   
+   email: S533713@nwmissouri.edu,
    course_name: 'GDP-1',
-
-   codeword_hidden: true
-
+   codeword: null (optional)
   }
-
-]
-
-**admin info document:**
-
-[
- {
-   admin_id: '1',
-
-   admin_email_address: 'admin@gmail.com',
-
-   admin_password: '*********'
-
-  }
-
 ]
 ```
 
