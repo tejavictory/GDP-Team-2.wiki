@@ -4,15 +4,15 @@
 
 We are going to store the data as follows:
 
-**User info:** email_address, password, first_name, last_name, role.
+**User Information:** Email, Password, Last Name, First Name, Role
 
-**Course info:** course_name, pre_survey_link, post_survey_link, Stu_email_address, start_date, end_date, codewordset_name
+**Course Information:** Course Name, Start Date, End Date, Pre Survey Link, Post Survey Link, Codeword Set
 
-**Codeword info:** codewordset_name, Ins_email_address
+**Codewords Information:** Codeword Set ID, Type, Creator
 
-**CourseStudent info:** Ins_email_address, Stu_email_address, course_name, codeword_hidden
+**CourseStudent Information:** Course ID, User ID, Codeword Set ID
 
-**Admin info:** admin_id, admin_email_address, admin_password
+**Admin Information:** Admin ID, Admin Email, Admin Password
 
 ## Data Security:
 
