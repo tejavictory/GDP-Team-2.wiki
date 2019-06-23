@@ -28,6 +28,8 @@ Based on the usage of data in the application, we prefer to use a non-relational
 
 **User info document**
 
+```
+
 [
 
   {
@@ -115,6 +117,7 @@ Based on the usage of data in the application, we prefer to use a non-relational
   }
 
 ]
+```
 
 ## Specific roles cannot see:
 
