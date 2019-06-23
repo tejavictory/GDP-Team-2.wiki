@@ -134,3 +134,4 @@ Based on the usage of data in the application, we prefer to use a non-relational
 
 ## ER Diagram:
 
+![ERD](https://github.com/tejavictory/GDP-Team-2/raw/master/GDPERD.jpeg)
