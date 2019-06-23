@@ -14,15 +14,15 @@ We are going to store the data as follows:
 
 **Admin Information:** Admin ID, Admin Email, Admin Password
 
-## Data Security:
-
-1. Before storing user details into a database user is authenticated by email verification.
-2. User details are stored in database securely using encryption.
-3. Admin and Instructor are restricted to view student codeword.
+## Data Security (Initial Plan):
+ 
+1. Users and Admin passwords are stored in database securely using encryption.
+1. Instructors are restricted to view student codeword but can see whether a student received codeword.
+1. Codeword Set access is restricted to Student.
 
 ## Data storage: 
 
-Based on the usage of data in the application, we prefer to use a non-relational database called MongoDB.
+Based on the usage of data in the application, we prefer to use a non-relational database - MongoDB.
 
 ## Example Document
 
