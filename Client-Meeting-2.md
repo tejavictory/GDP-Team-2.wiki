@@ -1,21 +1,18 @@
-** Client:** Dr.Charles Hoot
+**Client:** Dr. Charles Hoot
 
+**Advisor:** Dr. Nathan Eloe
 
-** Advisor:** Dr.Nathan Eloe
+**Team-2:**
 
+- Sai Krishna Teja Kancharla
 
-** Team-2:**
+- Preetham Potu
 
+- Karthik Reddy Muthyala
 
-Sai Krishna Teja Kancharla
+- Mouni Krishna Atluri
 
-Preetham Potu
-
-Karthik Reddy Muthyala
-
-Mouni Krishna Atluri
-
-Mushafiq Fakki
+- Mushafiq Fakki
 
 
 **Date:** 06/20/2019                
