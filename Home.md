@@ -18,3 +18,4 @@
 - [Use Cases](https://github.com/tejavictory/GDP-Team-2/wiki/Use-Cases)
 - [Sketches](https://github.com/tejavictory/GDP-Team-2/wiki/Sketches)
 - [Data Management Plan](https://github.com/tejavictory/GDP-Team-2/wiki/Data-Management-Plan)
+- [Non Functional Requirements](https://github.com/tejavictory/GDP-Team-2/wiki/Non-Functional-Requirements)
