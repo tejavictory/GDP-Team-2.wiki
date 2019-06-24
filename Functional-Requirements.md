@@ -12,3 +12,5 @@ FR7|The system SHALL provide the details of the courses the student is registere
 FR8|The system SHALL display the codeword for the course to the student.| |
 FR9|The system SHALL display the links to the start and end surveys for every course.| |
 FR10|The system SHALL allow the admin to add another admin.| |
+FR11|The system SHALL allow the admin to approve instructor privileges to those requested.| |
+FR12|The system SHOULD allow the instructors to modify a course information including start and end dates, start and end survey links.| |
