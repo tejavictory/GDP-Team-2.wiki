@@ -16,3 +16,5 @@ FR11|The system SHALL allow the admin to approve instructor privileges to those 
 FR12|The system SHOULD allow the instructors to modify a course information including start and end dates, start and end survey links.| |
 FR13|The system SHALL allow the instructors to add or remove students to a course.| |
 FR14|The system SHALL allow the instructors to clone and edit a codeword set.| |
+FR15|The system SHALL allow the instructors to add a codeword set.| |
+FR16|The system SHOULD allow the instructor to anonymously assign codewords to students in a course.| |
