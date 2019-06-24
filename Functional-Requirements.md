@@ -2,10 +2,10 @@
 
 **Section or Requirement ID**|**Requirement Definition**|**Priority**|**Use case mapping**
 :-----:|-----|:-----:|:-----:
-FR1|The system SHALL allow only Instructors and Students to sign up| |
-FR2|The system SHALL verify the registered email address of the users by sending a link.| |
-FR3|The system SHALL accept user login credentials.| |
-FR4|The system SHALL allow users (Instructors) to request Instructor previlleges| |
+FR1|The system SHALL allow only the Instructors and Students to sign up| |
+FR2|The system SHALL verify the registered email address of the user by sending a link.| |
+FR3|The system SHALL accept the user login credentials.| |
+FR4|The system SHALL allow the users (Instructors) to request Instructor previlleges| |
 FR5|The system SHALL perform validation on the user credentials.| |
 FR6|The system SHALL store the passwords of the users in encrypted format.| |
 FR7|The system SHALL provide the details of the courses the student is registered in, to the student.| |
