@@ -10,3 +10,5 @@ FR5|The system SHALL perform validation on the user credentials.| |
 FR6|The system SHALL store the passwords of the users in encrypted format.| |
 FR7|The system SHALL provide the details of the courses the student is registered in, to the student.| |
 FR8|The system SHALL display the codeword for the course to the student.| |
+FR9|The system SHALL display the links to the start and end surveys for every course.| |
+FR10|The system SHALL allow the admin to add another admin.| |
