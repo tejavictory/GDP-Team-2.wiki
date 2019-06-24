@@ -8,3 +8,5 @@ FR3|The system SHALL accept user login credentials.| |
 FR4|The system SHALL allow users (Instructors) to request Instructor previlleges| |
 FR5|The system SHALL perform validation on the user credentials.| |
 FR6|The system SHALL store the passwords of the users in encrypted format.| |
+FR7|The system SHALL provide the details of the courses the student is registered in, to the student.| |
+FR8|The system SHALL display the codeword for the course to the student.| |
