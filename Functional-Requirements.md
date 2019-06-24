@@ -14,3 +14,5 @@ FR9|The system SHALL display the links to the start and end surveys for every co
 FR10|The system SHALL allow the admin to add another admin.| |
 FR11|The system SHALL allow the admin to approve instructor privileges to those requested.| |
 FR12|The system SHOULD allow the instructors to modify a course information including start and end dates, start and end survey links.| |
+FR13|The system SHALL allow the instructors to add or remove students to a course.| |
+FR14|The system SHALL allow the instructors to clone and edit a codeword set.| |
