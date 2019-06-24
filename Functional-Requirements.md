@@ -18,3 +18,5 @@ FR13|The system SHALL allow the instructors to add or remove students to a cours
 FR14|The system SHALL allow the instructors to clone and edit a codeword set.| |
 FR15|The system SHALL allow the instructors to add a codeword set.| |
 FR16|The system SHOULD allow the instructor to anonymously assign codewords to students in a course.| |
+FR17|The system SHALL provide Instructor with Student privilege.| | 
+FR18|The system MAY allow the instructor to view all the students in a course.| | 
