@@ -19,11 +19,11 @@
 | 4   | Integrity    |                                                                                            | 
 | 4.1 |              | When a password is reset, the old password will be overridden in the database immediately. | 
 | 4.2 |              | Any change in course information or codeword sets will be recorded in the database.        |
-| 4.3 |              | All the data including dates, survey links and email are checked for accuracy.             |  
+| 4.3 |              | All the data including dates, survey links, and email are checked for accuracy.            |  
 | 5   | Usability    |                                                                                            | 
 | 5.1 |              | The system shall be usable in any platform like Windows, Mac, Chrome OS.                   | 
 | 5.2 |              | The system will be usable for everyone without any training.                               | 
 | 5.3 |              | Users wouldn't have to put in much effort in using the system.                             | 
-                                                                                        | 
+                                                                                     
 
 
