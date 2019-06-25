@@ -12,7 +12,7 @@
 
 #### Use case diagram
 
-![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/use%20case%20sign%20up%20diagram.png)
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/SignUp_Usecase.PNG)
 
 ### Use Case 2: Sign In/Log In
 
