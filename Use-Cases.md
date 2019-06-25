@@ -1,8 +1,8 @@
 ### Use Case 1: Sign Up
 
-**Title(Goal):** Student, Instructor, and Admin can create an account 
+**Title(Goal):** Student and Instructor can create an account 
 
-**Primary Actor:** Student, Admin or Instructor
+**Primary Actor:** Student, Instructor
 
 **Scope:** Organization 
 
