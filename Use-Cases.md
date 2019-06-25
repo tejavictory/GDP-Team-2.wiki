@@ -123,7 +123,7 @@ Primary Actor: Student, Instructor, Admin
 
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/Insstructor%20Approvals.JPG)
 
-### Use Case:9 Codeword visibility
+### Use Case:9 View the Codeword
 
 **Title(Goal):** Students can view the codeword.
 
