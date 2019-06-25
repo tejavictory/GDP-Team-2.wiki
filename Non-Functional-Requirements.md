@@ -12,6 +12,8 @@
 | 3.2 |              | The modified data should be updated for all users at real time.                            | 
 | 3.3 |              | The response time will be very quick while retrieving the codewords.                       | 
 | 3.4 |              | The system will not be overloaded if multiple users access at same time.                   | 
+| 4   | Integrity    |                                                                                            | 
+| 4.1 |              | When a password is reset, the old password will be overridden in the database immediately. | 
 | 5   | Usability    |                                                                                            | 
 
 
