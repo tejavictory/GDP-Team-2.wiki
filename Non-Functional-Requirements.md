@@ -10,5 +10,7 @@
 | 3   | Efficiency   |                                                                                            | 
 | 3.1 |              | Minimum bandwidth will be used by the system for performing the operations.                | 
 | 3.2 |              | The modified data should be updated for all users at real time.                            | 
+| 3.3 |              | The response time will be very quick while retrieving the codewords.                       | 
+| 3.4 |              | The system will not be overloaded if multiple users access at same time.                   | 
 
 
