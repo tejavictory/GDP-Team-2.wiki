@@ -9,7 +9,7 @@
 | 1.4 |              | Passwords are not visible in plain text in the database.                                   | 
 | 2   | Availability |                                                                                            | 
 | 2.1 |              | The system is available for the users at all times.                                        | 
-| 2.2 |              | The codewords and survey links shall be available to the students.                         | 
+| 2.2 |              | The codewords and survey links shall be available until the course exists.                 | 
 | 2.3 |              | The database shall have a backup of the registration data.                                 | 
 | 3   | Efficiency   |                                                                                            | 
 | 3.1 |              | Minimum bandwidth will be used by the system for performing the operations.                | 
