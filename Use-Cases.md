@@ -95,15 +95,15 @@ Primary Actor: Student, Instructor, Admin
 !["Use case Diagram"](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/Logout.JPG)
 
 
-### Use Case:7 Admin monitoring
+### Use Case:7 Admin Manages Users
 
-**Title(Goal):** Admin monitors all the application.
+**Title(Goal):** Admin manages the users either instructors or students.
 
 **Primary Actor:** Admin
 
 **Scope:** Organization 
 
-**Story:**  Admin can add, delete, update the users.
+**Story:**  Admin can add, delete, update the instructors or students.
 
 #### Use Case Diagram
 
