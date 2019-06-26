@@ -52,3 +52,8 @@
 
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/CodeVis.jpg)
 
+### Add Courses Page - Mobile
+
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/AddCourse.jpg)
+
+
