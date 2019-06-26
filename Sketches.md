@@ -1,24 +1,22 @@
 # Sketches
 
-### Login Page - Mobile
-
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/Login.jpg)
-
 ### Register page - Mobile
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/Register.jpg)
 
+### Login Page - Mobile
+
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/Login.jpg)
+
+### Reset password - Mobile
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/ResetPwd.jpg)
+
+### Reset password Link - Mobile
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/ResetPwdLink.jpg)
+
 ### Role Check - Mobile
 
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/RoleCheck.jpg)
-
-### Instructor Registered - Mobile
-
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/instructorRegistered.jpg)
-
-### Student Registered - Mobile
-
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/studentRegistered.jpg)
 
 ### Admin Instructor Requests - Mobile
 
@@ -58,12 +56,6 @@
 
 ### Add Codewords - Mobile
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/CodeAdd.jpg)
-
-### Reset password - Mobile
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/ResetPwd.jpg)
-
-### Reset password Link - Mobile
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/ResetPwdLink.jpg)
 
 ### User Details - Mobile
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/UserDetails.jpg)
