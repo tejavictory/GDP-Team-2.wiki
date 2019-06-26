@@ -10,6 +10,8 @@
 
 **Story:** Any Organization people can create an account by providing his/her credentials. These credentials are used for the future login into their account. 
 
+*FR 1, 2, 5, 6*
+
 #### Use case diagram
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/SignUp_Usecase.PNG)
@@ -25,6 +27,8 @@
 **Level:** Primary task
 
 **Story:** Any Organization people having login credentials can be able to login into the application by providing the valid email and password.
+
+*FR 3, 5*
 
 #### Use case diagram
 
@@ -42,6 +46,8 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:** If Student, Instructor or Admin forget the password, they can be able to change their password.
 
+*FR 21*
+
 #### Use case diagram
 
 ![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/Reset%20Password.JPG)
@@ -57,6 +63,8 @@ Primary Actor: Student, Instructor, Admin
 **Level:** Primary task
 
 **Story:** The Admin or Instructor can create the codewords and these created codewords can be modified by them.
+
+*FR 14, 15*
 
 #### Use case Diagram
 
@@ -74,6 +82,8 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:** The Instructor can be able to distribute the codewords to the students randomly. These codewords that are distributed are Unique and have no redundancy.
 
+*FR 16, 20*
+
 #### Use Case Diagram
 
 ![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/Distribute%20Codewords.JPG)
@@ -90,6 +100,8 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:** The Login user(Student/instructor/Admin) can log out from the application after the completion of work each time.
 
+*FR 22*
+
 #### Use Case Diagram
 
 !["Use case Diagram"](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/Logout.JPG)
@@ -105,6 +117,8 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:**  Admin can add, delete, update the instructors or students.
 
+*FR 23*
+
 #### Use Case Diagram
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/usecase%20for%20admin.png)
@@ -118,6 +132,8 @@ Primary Actor: Student, Instructor, Admin
 **Scope:** Organization 
 
 **Story:** Admin can update, add, delete the instructors or their permissions.
+
+*FR 11*
 
 #### Use Case Diagram
 
@@ -133,6 +149,8 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:** Students can see the codeword for the particular course.
 
+*FR 8*
+
 #### Use Case Diagram
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/codeword_visibility.jfif)
@@ -147,6 +165,8 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:** Instructors can add students to any course they involve in.
 
+*FR 13*
+
 #### Use Case Diagram
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/addingStudents.jfif)
@@ -160,6 +180,8 @@ Primary Actor: Student, Instructor, Admin
 **Scope:** Organization 
 
 **Story:** Admin can remove the courses that has been there for too long or not of use.
+
+*FR 24*
 
 #### Use Case Diagram
 
@@ -177,6 +199,8 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:** Instructors can add course and course information.
 
+*FR 25*
+
 #### Use Case Diagram
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/AddingCourses.jpeg)
@@ -193,6 +217,8 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:** Instructors can edit course and course information along with the students in that course.
 
+*FR 12*
+
 #### Use Case Diagram
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/EditingCourses.jpeg)
 
@@ -205,6 +231,8 @@ Primary Actor: Student, Instructor, Admin
 **Scope:** Organization 
 
 **Story:** Only the admin can add other admins.
+
+*FR 10*
 
 #### Use Case Diagram
 
@@ -219,6 +247,8 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:** Students can view all the courses they are registered in and can also view the course information.
 
+*FR 7, 9*
+
 #### Use Case Diagram
 
 
@@ -231,6 +261,8 @@ Primary Actor: Student, Instructor, Admin
 **Scope:** Organization 
 
 **Story:** Instructors initially provided with student access will be allowed to request for Instructor privileges to the admin.
+
+*FR 4, 17*
 
 #### Use Case Diagram
 
