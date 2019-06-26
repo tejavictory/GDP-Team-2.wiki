@@ -56,14 +56,14 @@
 
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/AddCourse.jpg)
 
-### Code Add - Mobile
+### Add Codewords - Mobile
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/CodeAdd.jpg)
 
 ### Reset password - Mobile
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/ResetPwd.jpg)
 
 ### Reset password Link - Mobile
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/ResetPwd.jpg)
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/ResetPwdLink.jpg)
 
 ### User Details - Mobile
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/UserDetails.jpg)
