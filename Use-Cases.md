@@ -177,3 +177,15 @@ Primary Actor: Student, Instructor, Admin
 #### Use Case Diagram
 
 
+### Use Case:13 Editing Courses
+
+**Title(Goal):** Instructors edit the courses
+
+**Primary Actor:** Instructor
+
+**Scope:** Organization 
+
+**Story:** Instructors can edit course and course information along with the students in that course.
+
+#### Use Case Diagram
+
