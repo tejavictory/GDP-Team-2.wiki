@@ -60,7 +60,7 @@ Primary Actor: Student, Instructor, Admin
 
 #### Use case Diagram
 
-![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/Modify%20Codewords.JPG)
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/ModifyCodewords.PNG)
 
 ### Use Case 5: Distribute Codewords
 
