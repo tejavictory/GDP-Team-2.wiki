@@ -71,5 +71,8 @@
 ### Student account
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/StudAccIns.jpg)
 
+### Student edit details
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/EditDetails.jpg)
+
 
 
