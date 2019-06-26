@@ -254,6 +254,8 @@ Primary Actor: Student, Instructor, Admin
 *FR 7, 9*
 
 #### Use Case Diagram
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/View%20the%20courses.png)
+
 
 
 ### Use Case:16 Request Instructor Access
