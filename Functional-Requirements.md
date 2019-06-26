@@ -22,3 +22,8 @@ FR17|The system SHALL provide Instructor with Student privilege.| | UC 16
 FR18|The system MAY allow the instructor to view all the students in a course.| | 
 FR19|The system MAY allow the instructor to monitor the students receive a codeword.| | 
 FR20|The system MUST NOT allow the instructor to view the codeword associated with a student.| | UC 5
+FR21|The system SHALL allow the users to reset the password.| | UC 3
+FR22|The system SHOULD allow the users to logout. | | UC 6
+FR23|The system SHALL allow the admins to add, update, delete the instructors or students| | UC 7
+FR24|The system SHALL allow the admins to remove the stale courses.| | UC 11
+FR25|The system SHALL allow the instructors to add courses.| | UC 12
