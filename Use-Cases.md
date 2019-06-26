@@ -202,3 +202,17 @@ Primary Actor: Student, Instructor, Admin
 
 #### Use Case Diagram
 
+
+### Use Case:15 View the courses
+
+**Title(Goal):** Students can view the courses.
+
+**Primary Actor:** Student
+
+**Scope:** Organization 
+
+**Story:** Students can view all the courses they are registered in and can also view the course information.
+
+#### Use Case Diagram
+
+
