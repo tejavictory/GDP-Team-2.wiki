@@ -179,7 +179,7 @@ Primary Actor: Student, Instructor, Admin
 
 #### Use Case Diagram
 
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/Adding%20Courses.jpeg)
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/AddingCourses.jpeg)
 
 
 
@@ -194,4 +194,7 @@ Primary Actor: Student, Instructor, Admin
 **Story:** Instructors can edit course and course information along with the students in that course.
 
 #### Use Case Diagram
+
+
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/EditingCourses.jpeg)
 
