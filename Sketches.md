@@ -19,3 +19,8 @@
 ### Student Registered - Mobile
 
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/studentRegistered.jpg)
+
+### Admin Instructor Requests - Mobile
+
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/InsReq.jpg)
+
