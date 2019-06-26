@@ -47,3 +47,8 @@
 ### Codeword Invisible Page - Mobile
 
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/CodeInv.jpg)
+
+### Codeword visible Page - Mobile
+
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/CodeVis.jpg)
+
