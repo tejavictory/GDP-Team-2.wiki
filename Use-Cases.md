@@ -163,6 +163,9 @@ Primary Actor: Student, Instructor, Admin
 
 #### Use Case Diagram
 
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/Remove%20stale%20courses.png)
+
+
 
 ### Use Case:12 Adding Courses
 
@@ -176,6 +179,9 @@ Primary Actor: Student, Instructor, Admin
 
 #### Use Case Diagram
 
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/AddingCourses.jpeg)
+
+
 
 ### Use Case:13 Editing Courses
 
@@ -188,7 +194,7 @@ Primary Actor: Student, Instructor, Admin
 **Story:** Instructors can edit course and course information along with the students in that course.
 
 #### Use Case Diagram
-
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/EditingCourses.jpeg)
 
 ### Use Case:14 Admin add Admins
 
@@ -227,4 +233,5 @@ Primary Actor: Student, Instructor, Admin
 **Story:** Instructors initially provided with student access will be allowed to request for Instructor privileges to the admin.
 
 #### Use Case Diagram
+
 
