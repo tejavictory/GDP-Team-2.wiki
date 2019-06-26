@@ -24,3 +24,7 @@
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/InsReq.jpg)
 
+### Instructor Home Page (Approved) - Mobile
+
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/InsAccess.jpg)
+
