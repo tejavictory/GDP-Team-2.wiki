@@ -46,9 +46,9 @@ Primary Actor: Student, Instructor, Admin
 
 ![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/Reset%20Password.JPG)
 
-### Use Case 4: Modify(Add/Delete/Edit) Codewords
+### Use Case 4: Modify(Add/Edit) Codewords
 
-**Title(Goal):** Instructor or Admin can add, delete or edit the codewords
+**Title(Goal):** Instructor or Admin can add/edit the codewords
 
 **Primary Actor:** Instructor, Admin
 
@@ -58,7 +58,7 @@ Primary Actor: Student, Instructor, Admin
 
 **Story:** The Admin or Instructor can create the codewords and these created codewords can be modified by them.
 
-#### Use case Daiagram
+#### Use case Diagram
 
 ![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/Modify%20Codewords.JPG)
 
