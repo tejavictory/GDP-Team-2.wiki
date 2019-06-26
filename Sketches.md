@@ -31,6 +31,7 @@
 ### Admin Manage Users - Mobile
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/ManageUsers.jpg)
+
 ### Admin Menu - Mobile
 
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/AdminMenu.jpg)
@@ -38,3 +39,7 @@
 ### Instructor Codeword Main Page - Mobile
 
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/InsCodeMain.jpg)
+
+### Registration Success Page - Mobile
+
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/RegSuccess.jpg)
