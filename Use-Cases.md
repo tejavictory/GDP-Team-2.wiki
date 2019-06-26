@@ -164,3 +164,16 @@ Primary Actor: Student, Instructor, Admin
 #### Use Case Diagram
 
 
+### Use Case:12 Adding Courses
+
+**Title(Goal):** Instructors add the courses
+
+**Primary Actor:** Instructor
+
+**Scope:** Organization 
+
+**Story:** Instructors can add course and course information.
+
+#### Use Case Diagram
+
+
