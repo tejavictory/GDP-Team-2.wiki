@@ -150,3 +150,17 @@ Primary Actor: Student, Instructor, Admin
 #### Use Case Diagram
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/addingStudents.jfif)
+
+### Use Case:11 Remove Stale Courses
+
+**Title(Goal):** Admins remove the stale courses.
+
+**Primary Actor:** Admin
+
+**Scope:** Organization 
+
+**Story:** Admin can remove the courses that has been there for too long or not of use.
+
+#### Use Case Diagram
+
+
