@@ -236,6 +236,10 @@ Primary Actor: Student, Instructor, Admin
 
 #### Use Case Diagram
 
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/Admin%20add%20Admins.png)
+
+
+
 
 ### Use Case:15 View the courses
 
