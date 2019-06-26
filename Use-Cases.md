@@ -189,3 +189,16 @@ Primary Actor: Student, Instructor, Admin
 
 #### Use Case Diagram
 
+
+### Use Case:14 Admin add Admins
+
+**Title(Goal):** Admins add other admins
+
+**Primary Actor:** Admin
+
+**Scope:** Organization 
+
+**Story:** Only the admin can add other admins.
+
+#### Use Case Diagram
+
