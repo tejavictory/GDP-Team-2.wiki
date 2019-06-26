@@ -68,10 +68,10 @@
 ### User Details - Mobile
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/UserDetails.jpg)
 
-### Student account
+### Student Register - Mobile
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/StudAccIns.jpg)
 
-### Student edit details
+### Instructor Register - Mobile
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/EditDetails.jpg)
 
 ### Stale courses
