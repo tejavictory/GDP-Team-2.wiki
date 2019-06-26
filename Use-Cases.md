@@ -62,7 +62,7 @@ Primary Actor: Student, Instructor, Admin
 
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/ModifyCodewords.PNG)
 
-### Use Case 5: Distribute Codewords
+### Use Case 5: Distribute Codewords Anonymously
 
 **Title(Goal):** Instructor can distribute the created codewords randomly to their students.
 
