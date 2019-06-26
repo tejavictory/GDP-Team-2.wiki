@@ -216,3 +216,15 @@ Primary Actor: Student, Instructor, Admin
 #### Use Case Diagram
 
 
+### Use Case:16 Request Instructor Access
+
+**Title(Goal):** Instructors request for privileges.
+
+**Primary Actor:** Instructor
+
+**Scope:** Organization 
+
+**Story:** Instructors initially provided with student access will be allowed to request for Instructor privileges to the admin.
+
+#### Use Case Diagram
+
