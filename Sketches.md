@@ -10,7 +10,7 @@
 
 ### Role Check - Mobile
 
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/roleCheck.jpg)
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/RoleCheck.jpg)
 
 ### Instructor Registered - Mobile
 
