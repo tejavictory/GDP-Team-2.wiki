@@ -23,3 +23,7 @@
 ### Admin Menu - Mobile
 
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/AdminMenu.jpg)
+
+### Instructor Codeword Main Page - Mobile
+
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/InsCodeMain.jpg)
