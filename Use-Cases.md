@@ -28,7 +28,7 @@
 
 #### Use case diagram
 
-![](https://raw.githubusercontent.com/tejavictory/GDP-Team-2/master/Use%20case%20Diagrams/use%20case%202.png)
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/LoginUsecase.JPG)
 
 ### Use Case 3: Reset Password
 
