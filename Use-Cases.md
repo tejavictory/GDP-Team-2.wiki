@@ -163,6 +163,9 @@ Primary Actor: Student, Instructor, Admin
 
 #### Use Case Diagram
 
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/Remove%20stale%20courses.png)
+
+
 
 ### Use Case:12 Adding Courses
 
