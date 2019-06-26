@@ -2,7 +2,7 @@
 
 ### Login Page - Mobile
 
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/login.jpg)
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/Login.jpg)
 
 ### Register page - Mobile
 
