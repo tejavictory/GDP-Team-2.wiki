@@ -28,3 +28,6 @@
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/InsAccess.jpg)
 
+### Admin Manage Users - Mobile
+
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/ManageUsers.jpg)
