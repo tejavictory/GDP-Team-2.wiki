@@ -12,7 +12,7 @@
 
 #### Use case diagram
 
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/SignUp_Usecase.PNG)
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/SignUp_Usecase.PNG)
 
 ### Use Case 2: Sign In/Log In
 
@@ -28,7 +28,7 @@
 
 #### Use case diagram
 
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/LoginUsecase.JPG)
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/LoginUsecase.JPG)
 
 ### Use Case 3: Reset Password
 
@@ -60,7 +60,7 @@ Primary Actor: Student, Instructor, Admin
 
 #### Use case Diagram
 
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/ModifyCodewords.PNG)
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/ModifyCodewords.PNG)
 
 ### Use Case 5: Distribute Codewords Anonymously
 
@@ -92,7 +92,7 @@ Primary Actor: Student, Instructor, Admin
 
 #### Use Case Diagram
 
-!["Use case Diagram"](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/Logout.JPG)
+!["Use case Diagram"](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/Logout.JPG)
 
 
 ### Use Case:7 Admin Manages Users
@@ -107,7 +107,7 @@ Primary Actor: Student, Instructor, Admin
 
 #### Use Case Diagram
 
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/usecase%20for%20admin.png)
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/usecase%20for%20admin.png)
 
 ### Use Case:8 Admin approves Instructors
 
@@ -121,7 +121,7 @@ Primary Actor: Student, Instructor, Admin
 
 #### Use Case Diagram
 
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/Insstructor%20Approvals.JPG)
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/Insstructor%20Approvals.JPG)
 
 ### Use Case:9 View the Codeword
 
@@ -163,7 +163,7 @@ Primary Actor: Student, Instructor, Admin
 
 #### Use Case Diagram
 
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/Remove%20stale%20courses.png)
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/Remove%20stale%20courses.png)
 
 
 
@@ -179,7 +179,7 @@ Primary Actor: Student, Instructor, Admin
 
 #### Use Case Diagram
 
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/AddingCourses.jpeg)
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/AddingCourses.jpeg)
 
 
 
@@ -194,7 +194,7 @@ Primary Actor: Student, Instructor, Admin
 **Story:** Instructors can edit course and course information along with the students in that course.
 
 #### Use Case Diagram
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/EditingCourses.jpeg)
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/EditingCourses.jpeg)
 
 ### Use Case:14 Admin add Admins
 
