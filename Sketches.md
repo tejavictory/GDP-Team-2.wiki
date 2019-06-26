@@ -6,7 +6,7 @@
 
 ### Register page - Mobile
 
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/register.jpg)
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/Register.jpg)
 
 ### Role Check - Mobile
 
