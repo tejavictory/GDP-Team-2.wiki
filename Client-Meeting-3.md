@@ -17,31 +17,35 @@
 - Mushafiq Fakki
 
 
-**Date:** 06/20/2019                
+**Date:** 06/27/2019                
 
-**Meeting Start Time:** 10:54 AM
+**Meeting Start Time:** 10:53 AM
 
-**Agenda:** Client Meeting 3. To discuss with the Client, the sketch updates and other required information.
+**Agenda:** Client Meeting 3(About the UI Sketch and functionalities).
 
 **Questions & Answers:**
 
-**10:54  Client:**    How will you change the usability?
+**10:53 Team:** Showing UI Sketch to the client
 
-**10:54  Team:** By adding appropriate signifiers and functionalities
+**10:54 Client:** How you make the usability better?
 
-**10:56  Client:** What didn't work?
+**10:54 Team:** By adding appropriate signifiers and functionalities
 
-**10:56  Team:** Many things. I wouldn't say didn't work but I can't find the functionalities.
+**10:56 Client:** Admin must not able to see what codewords are assigned to students.
 
-**10:59  Client:** I am going to watch your use cases
+**10:57 Team:** Ok sir, We make a note of it and make sure admin cannot see the assigned codewords.
 
 **11:00 Client:** How can you say that registration is successful?
 
 **11:00 Team:** By verifying their email after they registered.
 
-**11:01 Client:** How can you say that it is verified?
+**11:01 Client:** You should not tell registration is successful until their email is verified.
 
-**11:01 Team:** Lets make it a registration pending state or just make them enter a temporary password sent to mail.
+**11:01 Team:** Then we show that registration in a pending state until their email is verified.
+
+**11:02 Client:** Users should not be able to access the website until the verification is done.
+
+**11:02 Team:** We will remove the temporary home page provided to users after early registration and provide no access until verification is done.
 
 **11:03 Client:** How are you going to indicate if there is not a start link?
 
