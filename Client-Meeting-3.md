@@ -99,7 +99,7 @@ how maybe filter them?
 
 not required of new email
 
-**11:19 Client: ** Its not on my list of admin functions?
+**11:19 Client:** Its not on my list of admin functions?
 stale courses
 
 
