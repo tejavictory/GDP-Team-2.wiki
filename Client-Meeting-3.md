@@ -21,7 +21,7 @@
 
 **Meeting Start Time:** 10:53 AM
 
-**Agenda:** Client Meeting 3(About the UI Sketch and functionalities).
+**Agenda:** Client Meeting 3(About the improved UI Sketches and functionalities).
 
 **Questions & Answers:**
 
@@ -30,6 +30,10 @@
 **10:54 Client:** How you make the usability better?
 
 **10:54 Team:** By adding appropriate signifiers and functionalities
+
+**10:56 Client:** What didn't work?
+
+**10:56 Team:** Many things. I wouldn't say didn't work but I can't find the functionalities.
 
 **10:56 Client:** Admin must not able to see what codewords are assigned to students.
 
@@ -61,11 +65,9 @@
 
 **11:09 Client:** Make sure that Start & End links are definitely optional but not Start and End dates
 
-**11:09 Team:** We make Start and End Links are optional. Initially, We thought it's mandatory. 
+**11:09 Team:** We thought the same. 
 
-**11:10 Client:** No need of cloning the codeword set as it's not a part of the requirement. It's maybe good but I will not recommend that.
-
-**11:11 Team:** The Cloning makes easier and saves time to add/edit new codeword set. So, We keep using that If it's not recommended we will remove the cloning option.
+**11:10 Client:** Cloning the codeword set and editing it, satisfied with that. 
 
 **11:12 Client:** It should have an option to add all codewords at a time along with adding one at a time. 
 
@@ -81,7 +83,7 @@
 
 **11:20 Client:** Don't allow admin to edit user details, We don't need to edit user information.
 
-***Meeting End Time:** 11:22 PM
+**Meeting End Time:** 11:22 PM
 
 
 
