@@ -67,17 +67,24 @@
 
 **11:11 Team:** The Cloning makes easier and saves time to add/edit new codeword set. So, We keep using that If it's not recommended we will remove the cloning option.
 
-**11:12 Client:** 
+**11:12 Client:** It should have an option to add all codewords at a time along with adding one at a time. 
 
-**11:12 Team:** Okay. Lets do a file upload and another functionality of adding extra codewords to the same set.
+**11:12 Team:** Okay. We provide an option to upload a file and another functionality of adding extra codewords to the same set.
 
-**11:15 Client:** Manage users what does it do?
+**11:14 Client:** The number of codewords should be automatically counted based on their number.
 
-**11:16 Team:** Edit or Delete Users
+**11:15 Team:** We will add the functionality for it like automatically counting the number of codewords present.
 
-**11:17 Client:** We don't need to edit user information.
+**11:17 Client:** Manage users in the admin dashboard what does it mean?
 
-**11:19 Client:** Its not on my list of admin functions. Stale courses. But yeah I'm OK with it.
+**11:18 Team:** The purpose of it is to Edit or Delete Users
+
+**11:20 Client:** Don't allow admin to edit user details, We don't need to edit user information.
+
+***Meeting End Time:** 11:22 PM
+
+
+
 
 
 
