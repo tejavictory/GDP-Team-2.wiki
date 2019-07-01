@@ -2,8 +2,8 @@
 
 ### Project Information
 
-- [About the Developers](https://github.com/tejavictory/GDP-Team-2/wiki/About-the-Developers)
 - [Problem Statement](https://github.com/tejavictory/GDP-Team-2/wiki/Problem-Statement)
+- [About the Developers](https://github.com/tejavictory/GDP-Team-2/wiki/About-the-Developers)
 
 ### Design:
 
@@ -13,7 +13,7 @@
 - [Data Management Plan](https://github.com/tejavictory/GDP-Team-2/wiki/Data-Management-Plan)
 - [Sketches](https://github.com/tejavictory/GDP-Team-2/wiki/Sketches)
 
-### Meetings Minutes: 
+### Meeting Minutes: 
 
 - [Client Meeting June 13, 2019](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Meeting)
 - [Client Meeting June 20, 2019](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Meeting-2)
