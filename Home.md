@@ -12,6 +12,7 @@
 - [Non Functional Requirements](https://github.com/tejavictory/GDP-Team-2/wiki/Non-Functional-Requirements)
 - [Data Management Plan](https://github.com/tejavictory/GDP-Team-2/wiki/Data-Management-Plan)
 - [Sketches](https://github.com/tejavictory/GDP-Team-2/wiki/Sketches)
+- [Usability Testing](https://github.com/tejavictory/GDP-Team-2/wiki/Usability-Testing)
 
 ### Meeting Minutes
 
@@ -22,4 +23,3 @@
 
 ### Development
 
-- [Usability Testing](https://github.com/tejavictory/GDP-Team-2/wiki/Usability-Testing)
