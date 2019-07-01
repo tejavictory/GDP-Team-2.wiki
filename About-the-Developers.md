@@ -1,5 +1,3 @@
-# GDP-Team-2
-
 ## About the Developers
 
 **Sai Krishna Teja Kancharla**
@@ -26,6 +24,5 @@
 
 - **Github username:** preethampotu
 - **Github link:** https://github.com/preethampotu
-- **Strengths and Interests:** I am interested in coding, languages like Java, C, C++, etc. Developing websites using html.css, javascript, etc. 
-
+- **Strengths and Interests:** I am interested in coding languages like Java, C, C++.
 
