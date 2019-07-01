@@ -20,7 +20,7 @@
 **Karthik Reddy Muthyala**
 - **Github username:** karthikmuthyala
 - **Github link:** https://github.com/karthikmuthyala
-- **Strengths and Interests:** I am good at Java,html,Css,node.js, javascript, etc. 
+- **Strengths and Interests:** I am good at Java,html,Css,node.js, javascript. 
 
 **Preetham Potu**
 
