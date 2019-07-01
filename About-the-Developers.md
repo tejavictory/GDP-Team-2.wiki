@@ -3,19 +3,19 @@
 ## About the Developers
 
 **Sai Krishna Teja Kancharla**
-- **Github Username:** tejavictory
-- **Github Link:** https://github.com/tejavictory
+- **Github username:** tejavictory
+- **Github link:** https://github.com/tejavictory
 - **Strengths and Interests:** I can code in Python, Java, C, C#, HTML, Javascript. I made projects on .NET, Node.js and BCI using Arduino.
 
 **Mouni Krishna Atluri**
 - **Github username:** mounikrishna
-- **Github Link:** https://github.com/mounikrishna
+- **Github link:** https://github.com/mounikrishna
 - **Strengths and Interests:** My strengths are java, c, .net, javascript, HTML and CSS. And my major interest in the computing world is working with the cloud.
 
 **Mushafiq Fakki**
 - **GitHub username:**  mushafiq
-- **GitHub Link:**  https://github.com/mushafiq
-- **Strengths and Interests:**  My strengths are java, C #.net, C++, javascript, html and css.I am interested in databases.
+- **GitHub link:**  https://github.com/mushafiq
+- **Strengths and Interests:**  My strengths are java, C #.net, C++, javascript, HTML and CSS. I am interested in databases.
 
 **Karthik Reddy Muthyala**
 - **Github username:** karthikmuthyala
