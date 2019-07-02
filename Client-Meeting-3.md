@@ -76,6 +76,12 @@
 
 **11:20 Client:** Don't allow admin to edit user details, We don't need to edit user information.
 
+**12:20 Client:** At the end of the meeting client remembered a few points to us about the admin tasks.
+Admin can retrive student list.
+Admin can accept/decline instructor,student privilages.
+Admin can delete instructors.
+Admin can delete individuals.
+
 **Meeting End Time:** 11:22 PM
 
 
