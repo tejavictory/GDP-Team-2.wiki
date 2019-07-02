@@ -13,6 +13,7 @@
 - [Data Management Plan](https://github.com/tejavictory/GDP-Team-2/wiki/Data-Management-Plan)
 - [Sketches](https://github.com/tejavictory/GDP-Team-2/wiki/Sketches)
 - [Usability Testing](https://github.com/tejavictory/GDP-Team-2/wiki/Usability-Testing)
+- [Usability Test Script](https://github.com/tejavictory/GDP-Team-2/wiki/Usability-Test-Script)
 
 ### Meeting Minutes
 
