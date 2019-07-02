@@ -132,7 +132,7 @@
 - **Primary Actor:** Instructor
 - **Scope:** Organization 
 - **Story:** Instructors can add or remove a course and course information.
-- **FR 25**
+- **FR 25, 26**
 - *Use Case Diagram*
 
 ![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/Add-Remove%20courses%20Instructor.JPG)
