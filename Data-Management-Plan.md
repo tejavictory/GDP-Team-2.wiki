@@ -2,45 +2,41 @@
 
 ### Summary of data need to be stored
 
-We are going to store the data as follows:
+We are going to store the data as follows
 
-**User Information:** Email, Password, Last Name, First Name, Role (Users include Students, Instructors and Admins)
+- **User Information:** Email, Password, Last Name, First Name, Role (Users include Students, Instructors and Admins)
+- **Course Information:** Course Name, Start Date, End Date, Pre Survey Link, Post Survey Link, Codeword Set
+- **Codewords Information:** Codeword Set ID, Type, Creator
+- **User Course Information:** Course ID, User ID, Codeword Set ID
+- **Role:** Role ID, Role Name
 
-**Course Information:** Course Name, Start Date, End Date, Pre Survey Link, Post Survey Link, Codeword Set
-
-**Codewords Information:** Codeword Set ID, Type, Creator
-
-**User Course Information:** Course ID, User ID, Codeword Set ID
-
-**Role:** Role ID, Role Name
-
-## Data Security (Initial Plan):
+### Data Security (Initial Plan)
  
-1. Users and Admin passwords are stored in database securely using encryption.
-1. Instructors are restricted to view student codeword but can see whether a student received codeword.
-1. Codeword Set access is restricted to Student.
+- Users and Admin passwords are stored in a database securely using encryption.
+- Instructors are restricted to view student codeword but can see whether a student received codeword.
+- Codeword Set access is restricted to Student.
 
-## Data storage: 
+### Data Storage
 
 Based on the usage of data in the application, we prefer to use a non-relational database - MongoDB.
 
-## ER Diagram:
+### ER Diagram
 
 ![ERD](https://github.com/tejavictory/GDP-Team-2/raw/master/GDPERD.jpeg)
 
-## Specific roles cannot see:
+### Specific roles cannot see
 
-**Instructor restrictions:**
+**Instructor restrictions**
 
-* The instructor cannot see the codeword for the student.
-* The instructor cannot see other instructors assigned codeword sets for their courses.  
+- The instructor cannot see the codeword for the student.
+- The instructor cannot see other instructors assigned codeword sets for their courses.  
 
-**Student restrictions:**
+**Student restrictions**
 
-* Students cannot see other students code words.
-* Students cannot see the code word set assigned to the course.
+- Students cannot see other students code words.
+- Students cannot see the code word set assigned to the course.
 
-## Example Document
+### Example Document
 
 ```
 **User info document**

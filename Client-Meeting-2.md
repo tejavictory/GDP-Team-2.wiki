@@ -5,15 +5,10 @@
 **Team-2:**
 
 - Sai Krishna Teja Kancharla
-
 - Preetham Potu
-
 - Karthik Reddy Muthyala
-
 - Mouni Krishna Atluri
-
 - Mushafiq Fakki
-
 
 **Date:** 06/20/2019                
 
@@ -21,7 +16,7 @@
 
 **Agenda:** Client Meeting 2
 
-**Questions & Answers:**
+### Questions & Answers:
 
 **10:30 Team:** Can admin get notified when the student registered?  
 

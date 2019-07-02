@@ -1,5 +1,3 @@
-# Client Meeting 3
-
 **Client:** Dr. Charles Hoot
 
 **Advisor:** Dr. Nathan Eloe
@@ -7,15 +5,10 @@
 **Team-2:**
 
 - Sai Krishna Teja Kancharla
-
 - Preetham Potu
-
 - Karthik Reddy Muthyala
-
 - Mouni Krishna Atluri
-
 - Mushafiq Fakki
-
 
 **Date:** 06/27/2019                
 
@@ -23,7 +16,7 @@
 
 **Agenda:** Client Meeting 3(About the improved UI Sketches and functionalities).
 
-**Questions & Answers:**
+### Questions & Answers:
 
 **10:53 Team:** Showing UI Sketch to the client
 
