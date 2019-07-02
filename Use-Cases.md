@@ -126,16 +126,16 @@
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/Remove%20stale%20courses.png)
 
-### Use Case:12 Adding Courses
+### Use Case:12 Adding/Remove Courses
 
-- **Title(Goal):** Instructors add the courses
+- **Title(Goal):** Instructors add or remove the courses
 - **Primary Actor:** Instructor
 - **Scope:** Organization 
-- **Story:** Instructors can add course and course information.
+- **Story:** Instructors can add or remove a course and course information.
 - **FR 25**
 - *Use Case Diagram*
 
-![](https://github.com/tejavictory/GDP-Team-2/raw/master/Use%20case%20Diagrams/AddingCourses.jpeg)
+![]()
 
 ### Use Case:13 Editing Courses
 
