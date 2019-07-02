@@ -23,7 +23,8 @@
 |19|**Instructor**|FR19|The system MAY allow the instructor to monitor the students receive a codeword.| | UC 5
 |20|**Instructor**|FR20|The system MUST NOT allow the instructor to view the codeword associated with a student.| | UC 5
 |21|**Instructor**|FR25|The system SHALL allow the instructors to add courses.| | UC 12
-|22|**Admin**|FR10|The system SHALL allow the admin to add another admin.| |UC 14
-|23|**Admin**|FR11|The system SHALL allow the admin to approve instructor privileges to those requested.| | UC 8
-|24|**Admin**|FR23|The system SHALL allow the admins to add, delete the instructors or students| | UC 7
-|25|**Admin**|FR24|The system SHALL allow the admins to remove the stale courses.| | UC 11
+|22|**Instructor**|FR26|The system SHALL allow the instructors to remove courses.| | UC 12
+|23|**Admin**|FR10|The system SHALL allow the admin to add another admin.| |UC 14
+|24|**Admin**|FR11|The system SHALL allow the admin to approve instructor privileges to those requested.| | UC 8
+|25|**Admin**|FR23|The system SHALL allow the admins to add, delete the instructors or students| | UC 7
+|26|**Admin**|FR24|The system SHALL allow the admins to remove the stale courses.| | UC 11
