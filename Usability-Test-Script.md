@@ -60,6 +60,17 @@
 
 ***
 
+- **Login as Admin**
+  - **Steps**
+    1. Enter the Admin credentials
+    1. Click on Login
+  - **Accomplishment**
+  Task is accomplished when the user sees the Admin dashboard.
+  - **Follow up questions**
+    1. Were you able to login without any trouble?
+
+***
+
 - **Ask for Instructor Privileges**
   - **Steps**
     1. Login as an Instructor
