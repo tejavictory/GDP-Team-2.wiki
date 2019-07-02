@@ -1,22 +1,14 @@
-**Client :** Dr.Charles Hoot
+**Client:** Dr.Charles Hoot
 
+**Advisor:** Dr.Nathan Eloe
 
-**Advisor :** Dr.Nathan Eloe
+**Team-2:**
 
-
-**Team-2 :**
-
-
-Sai Krishna Teja Kancharla
-
-Preetham Potu
-
-Karthik Reddy Muthyala
-
-Mouni Krishna Atluri
-
-Mushafiq Fakki
-
+- Sai Krishna Teja Kancharla
+- Preetham Potu
+- Karthik Reddy Muthyala
+- Mouni Krishna Atluri
+- Mushafiq Fakki
 
 **Date:** 06/13/2019                
 
@@ -25,7 +17,7 @@ Mushafiq Fakki
 
 **Agenda:** To discuss project requirements with client
 
-**Questions & Answers:**
+### Questions & Answers:
 
 
 **12:20 Team:** Code words need to be unique?
