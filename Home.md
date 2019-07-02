@@ -10,10 +10,10 @@
 - [Use Cases](https://github.com/tejavictory/GDP-Team-2/wiki/Use-Cases)
 - [Functional Requirements](https://github.com/tejavictory/GDP-Team-2/wiki/Functional-Requirements)
 - [Non Functional Requirements](https://github.com/tejavictory/GDP-Team-2/wiki/Non-Functional-Requirements)
+- [Usability Testing (for the old prototype)](https://github.com/tejavictory/GDP-Team-2/wiki/Usability-Testing)
 - [Data Management Plan](https://github.com/tejavictory/GDP-Team-2/wiki/Data-Management-Plan)
 - [Sketches](https://github.com/tejavictory/GDP-Team-2/wiki/Sketches)
-- [Usability Testing](https://github.com/tejavictory/GDP-Team-2/wiki/Usability-Testing)
-- [Usability Test Script](https://github.com/tejavictory/GDP-Team-2/wiki/Usability-Test-Script)
+- [Usability Test Design Script](https://github.com/tejavictory/GDP-Team-2/wiki/Usability-Test-Script)
 
 ### Meeting Minutes
 
