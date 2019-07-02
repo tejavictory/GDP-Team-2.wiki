@@ -24,6 +24,7 @@
 | 5.1 |              | The system shall be usable in any platform like Windows, Mac, Chrome OS.                   | 
 | 5.2 |              | The system will be usable for everyone without any training.                               | 
 | 5.3 |              | Users wouldn't have to put in much effort in using the system.                             | 
+| 5.4 |              | The application is responsive and usable on small screens.                             | 
                                                                                      
 
 
