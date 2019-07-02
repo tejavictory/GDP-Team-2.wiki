@@ -135,7 +135,7 @@
 - **FR 25**
 - *Use Case Diagram*
 
-![]()
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Use%20case%20Diagrams/Add-Remove%20courses%20Instructor.JPG)
 
 ### Use Case:13 Editing Courses
 
