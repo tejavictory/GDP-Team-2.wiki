@@ -58,19 +58,19 @@
 
 ### Softrules Feedback Page - Mobile
 
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/Feedback.png)
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/Feedback.png)
 
-### Hardrules Feedback Page - Mobile
+### Hard rules Feedback Page - Mobile
 
-![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/FeedbackFld.png)
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/FeedbackFld.png)
 
 ### Admin Menu - Mobile
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/AdminMenu.jpg)
 
-### Admin Manage Users - Mobile
+### Admin Remove Users - Mobile
 
-![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/ManageUsers.jpg)
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/RmUsr.png)
 
 ### Admin Instructor Requests - Mobile
 
