@@ -48,9 +48,21 @@
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/InsCodeMain.jpg)
 
+### Clone and Edit Codeword set - Mobile
+
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/EditCdwd.png)
+
 ### Add Codewords - Mobile
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/CodeAdd.jpg)
+
+### Softrules Feedback Page - Mobile
+
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/Feedback.png)
+
+### Hardrules Feedback Page - Mobile
+
+![](https://github.com/tejavictory/GDP-Team-2/blob/master/Sketches/FeedbackFld.png)
 
 ### Admin Menu - Mobile
 
@@ -66,6 +78,8 @@
 
 ### Stale courses
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/StaleCourses.jpg)
+
+
 
 
 
