@@ -79,7 +79,10 @@
 ### Stale courses
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/StaleCourses.jpg)
 
+### Sample Web View for Student
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/StudentWebView.JPG)
 
-
+### Sample Web View for Instructor
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Sketches/InstructorWebView.JPG)
 
 
