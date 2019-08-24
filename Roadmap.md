@@ -15,3 +15,5 @@
 | Admin dashboard (Interface)        | 5 days  | 9/6/2019 8:00  | 9/12/2019 17:00  | 2  |
 | Admin functionalities              | 10 days | 9/13/2019 8:00 | 9/26/2019 17:00  | 11 |
 | Testing                            | 18 days | 9/17/2019 8:00 | 10/10/2019 17:00 | 3  |
+
+![](https://github.com/tejavictory/GDP-Team-2/raw/master/Gantt.JPG)
