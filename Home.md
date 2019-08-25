@@ -26,4 +26,5 @@
 
 - [Iteration Plan 1](https://github.com/tejavictory/GDP-Team-2/wiki/Iteration-Plan-1)
 - [Roadmap](https://github.com/tejavictory/GDP-Team-2/wiki/Roadmap)
+- [Iteration Plan 2](https://github.com/tejavictory/GDP-Team-2/wiki/Iteration-Plan-2)
 
