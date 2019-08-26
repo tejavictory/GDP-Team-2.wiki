@@ -9,7 +9,14 @@ We are moving both the above said tasks to current Iteration Plan.
 
 ### Individual Tasks
 
-
+| Student       | Task                                                                                                | Verification                                                                  |
+|---------------|-----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
+| Mouni Krishna | Prepare the data model/schema, Create login page                                                    | Check if login page has necessary widgets                                     |
+| Preetham      | Choose the database and change sample data according to new schema, Create Reset Password page      | Check if the data is valid and whether reset password has appropriate widgets |
+| Mushafiq      | Finalize the sketches for acceptance, Create Registration page                                      | Check if the UI sketches meets the latest requirements                        |
+| Karthik       | Prepare the templates for the dashboard pages and update all other necessary artifacts if necessary | Check if Student, Instructor and Admin dashboard pages are ready.             |
+| Krishna Teja  | Implement login functionality                                                                       | Check if login page works perfectly                                           |
+| Team          | Meet with client to get acceptance signature.                                                       | Add meeting minutes                                                           |
 
 
 
