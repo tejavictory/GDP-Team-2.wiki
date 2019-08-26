@@ -16,7 +16,7 @@ We are moving both the above said tasks to current Iteration Plan.
 | Mushafiq      | Finalize the sketches for acceptance, Create Registration page                                      | Check if the UI sketches meets the latest requirements                        |
 | Karthik       | Prepare the templates for the dashboard pages using ejs and update all other necessary artifacts if necessary | Check if Student, Instructor and Admin dashboard pages are ready.             |
 | Krishna Teja  | Implement login functionality in NodeJs                                                                       | Check if login page works perfectly                                           |
-| Team          | Meet with client to get acceptance signature.                                                       | Add meeting minutes                                                           |
+| Mouni Krishna, Preetham, Mushafiq, Karthik, Krishna Teja          | Meet with client to get acceptance signature.                                                       | Add meeting minutes                                                           |
 
 
 
