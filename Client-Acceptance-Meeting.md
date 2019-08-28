@@ -1,8 +1,8 @@
-Client: Dr. Charles Hoot
+**Client:** Dr. Charles Hoot
 
-Advisor: Dr. Nathan Eloe
+**Advisor:** Dr. Nathan Eloe
 
-Team-2:
+**Team-2:**
 
 Sai Krishna Teja Kancharla
 Preetham Potu
@@ -11,11 +11,11 @@ Mouni Krishna Atluri
 Mushafiq Fakki
 Date: 08/22/2019
 
-Meeting Start Time: 2:30 PM
+**Meeting Start Time:** 2:30 PM
 
-Agenda: Client Acceptance Meeting 1.
+**Agenda:** Client Acceptance Meeting 1.
 
-Client Reviewed all the web page sketches and provided some suggestions:
+Client Reviewed all the web page sketches and provided some **suggestions**:
 1. Verifying credentials should be done through the proper framework.
 2. Use the email verification link to reset the password to ensure more security.
 3. Instructor Home Page: Codeword Acknowledged option should be moved to first.
@@ -23,3 +23,4 @@ Client Reviewed all the web page sketches and provided some suggestions:
 5. Add Course web page: Use the course name as primary key and start and end date must be editable.
 
 
+**Meeting End Time:** 2:55 PM
