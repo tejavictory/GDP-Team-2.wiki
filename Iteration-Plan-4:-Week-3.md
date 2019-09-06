@@ -1,3 +1,10 @@
+**Tasks that are incomplete from previous plan:**
+
+1. Templates for dashboard pages (2 of them). (*Reason:* Only one got completed due to technology migration)
+1. Client acceptance signature. (*Reason:* Minor changes in the document)
+1. Reset Password functionality. (Will postpone this to later plans)
+We are moving the above said tasks to current Iteration Plan.
+
 # Iteration Plan for Week 3
 
 | Student                                                  | Task                                                                                                                              | Verification                                                             |
