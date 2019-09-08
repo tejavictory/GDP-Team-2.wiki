@@ -22,6 +22,7 @@
 - [Client Meeting June 27, 2019](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Meeting-3)
 - [Client Meeting on Sketches June 20, 2019](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Meeting-on-Sketches)
 - [Client Acceptance Meeting August 22, 2019](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Acceptance-Meeting)
+- [Client Acceptance Meeting August 29, 2019](https://github.com/tejavictory/GDP-Team-2/wiki/Client-Acceptance-Meeting-August-29,-2019)
 
 ### Development
 
