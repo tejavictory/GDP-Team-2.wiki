@@ -1,6 +1,6 @@
 # Database Instructions
 
-**We are using mySQL database in our project. Follow the steps given below for the installation**
+**We are using mySQL database in our project. Follow the steps given below for the installation and configuration**
 
 - First Install the mySQL community edition along with the workbench from the following link.
 https://dev.mysql.com/downloads/
