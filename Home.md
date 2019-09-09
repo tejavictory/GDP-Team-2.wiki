@@ -31,3 +31,7 @@
 - [Iteration Plan 2: Week 1](https://github.com/tejavictory/GDP-Team-2/wiki/Iteration-Plan-2)
 - [Iteration Plan 3: Week 2](https://github.com/tejavictory/GDP-Team-2/wiki/Iteration-Plan-3:-Week-2)
 - [Iteration Plan 4: Week 3](https://github.com/tejavictory/GDP-Team-2/wiki/Iteration-Plan-4:-Week-3)
+
+### Documentation
+
+- [Database Documentation](https://github.com/tejavictory/GDP-Team-2/wiki/Database-Documentation)
