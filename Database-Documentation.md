@@ -7,7 +7,7 @@ https://dev.mysql.com/downloads/
 
 - Create an instance with a user credential and make sure to set the password policy to Standard (Otherwise you might have issues with the backend api)
 
-- Creating a schema is easy, just right click and create schema.
+- Creating a schema is easy, Open the mySQL workbench and in the left panel, just right click and create schema.
 
 ![](https://github.com/tejavictory/GDP-Team-2/raw/master/Database%20Documentation/Schema.jpg)
 
