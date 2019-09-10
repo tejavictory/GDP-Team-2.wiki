@@ -13,3 +13,5 @@
 
 - Vue is a powerful framework for Single Page Application with validation tools and a combined store for mutations
 - It is also very easy to bind the variables in vue js
+
+=> We are trying to accomplish the Instructor Dashboard first as a team.
