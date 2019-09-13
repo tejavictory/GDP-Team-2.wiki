@@ -31,6 +31,15 @@
 |3.2.2|The system SHALL allow the instructor to provide a start and end dates of the course which is optional and the default date should be the current date and the end date should be 4 months from the start date|||
 |3.2.3|The system SHALL allow the instructor to add the start and end survey links which are optional|||
 |3.2.4|The system SHALL allow the instructor to upload student list through a CSV file (which contains student emails separated by comma)|||
+|3.2.5|The system SHALL display a button for assigning a codeword set to a particular course when codewords are not yet distributed|||
+|*3.3*|*The system SHALL allow Instructor to edit a course.*|||
+|3.3.1|The system SHALL allow the instructor to edit the course name|||
+|3.3.2|The system SHALL provide an error if the course name already exists|||
+|3.3.3|The system SHALL allow the user to edit the start and end dates of the course|||
+|3.3.4|The system SHALL NOT allow the instructor to pick end date before start date|||
+|3.3.5|The system SHALL require codeword set having count more than 20 percent of the student list|||
+|3.3.6|The system SHALL display a button for assigning a codeword set to a particular course when codewords are not yet distributed|||
+|3.4|The system SHALL allow the instructor to delete a course|||
 |**5**|**Functional Requirements for codewords in a codeword set - Soft Rules**|||
 |5.1| The system SHALL notify the user if the length of the codeword is too small or too big.|||
 |5.2| The system SHALL notify the user if the codeword is not a dictionary word |||
@@ -38,10 +47,10 @@
 |5.4| The system SHALL notify the user to accept/remove codewords that violate the soft rules |||
 |**6**|**Functional Requirements for codewords in a codeword set - Hard Rules**| | |
 |6.1| The system SHALL NOT allow codewords which are violating the hard rules.|||
-|6.2| The system SHALL notify the user with reason why particular codeword violates hard rule |||
+|6.2| The system SHALL notify the user with the reason why particular codeword violates hard rule |||
 |6.3| The system SHALL NOT accept the duplicates from the codeword set |||
-|6.4| The system SHALL NOT accept the codeword if length of the codeword is less than 3|||
-|6.4| The system SHALL NOT allow spaces, special characters and digits while creating the codeword and all the words should be UpperCase ||
+|6.4| The system SHALL NOT accept the codeword if the length of the codeword is less than 3|||
+|6.4| The system SHALL NOT allow spaces, special characters, and digits while creating the codeword and all the words should be UpperCase ||
 
 
 
