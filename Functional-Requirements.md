@@ -40,6 +40,16 @@
 |3.3.5|The system SHALL require codeword set having count more than 20 percent of the student list|||
 |3.3.6|The system SHALL display a button for assigning a codeword set to a particular course when codewords are not yet distributed|||
 |3.4|The system SHALL allow the instructor to delete a course|||
+|**4**|**Instructor and Admin managing a codeword set**| | |
+|4.1|The system SHALL allow the user to create a codeword set|||
+|4.2|The system SHALL allow the user to update a codeword set|||
+|4.3|The system SHALL allow the user to delete a codeword set|||
+|4.4|The system SHALL allow the user to provide a unique codeword set name|||
+|4.5|The system SHALL allow the user to add a codeword one per line in a text file|||
+|4.6|The system SHOULD allow the user to clone an existing codeword set|||
+|4.7|The system SHALL allow the user to download and share codeword set via email|||
+|4.8|The system SHALL allow the user to choose an option among keep/discard codewords that are violating the soft rules|||
+|4.9|The system will not add codeword that violates the hard rules and informs the user|||
 |**5**|**Functional Requirements for codewords in a codeword set - Soft Rules**|||
 |5.1| The system SHALL notify the user if the length of the codeword is too small or too big.|||
 |5.2| The system SHALL notify the user if the codeword is not a dictionary word |||
@@ -51,12 +61,12 @@
 |6.3| The system SHALL NOT accept the duplicates from the codeword set |||
 |6.4| The system SHALL NOT accept the codeword if the length of the codeword is less than 3|||
 |6.4| The system SHALL NOT allow spaces, special characters, and digits while creating the codeword and all the words should be UpperCase ||
-|**7**|**Functional requirements for an Admin Dashboard **| | |
-|7.1| The system SHOULD allow admin to add another admin.|||
+|**7**|**Functional requirements for an Admin Dashboard**| | |
+|7.1| The system SHOULD allow admin to add another admin|||
 |7.2| The system SHALL allow admin to approve/reject instructor privileges to those requested |||
 |7.3| The system SHALL allow admin to delete an instructor |||
 |7.4| The system SHALL allow admin to delete students |||
-|7.4| The system SHALL NOT allow the admin to edit the courses ||
+|7.4| The system SHALL NOT allow the admin to edit the courses| |
 
 
 
