@@ -36,4 +36,13 @@
 |5.2| The system SHALL notify the user if the codeword is not a dictionary word |||
 |5.3| The system SHALL allow the user to see all the anagrams from the codeword set |||
 |5.4| The system SHALL notify the user to accept/remove codewords that violate the soft rules |||
+|**6**|**Functional Requirements for codewords in a codeword set - Hard Rules**| | |
+|6.1| The system SHALL NOT allow codewords which are violating the hard rules.|||
+|6.2| The system SHALL notify the user with reason why particular codeword violates hard rule |||
+|6.3| The system SHALL NOT accept the duplicates from the codeword set |||
+|6.4| The system SHALL NOT accept the codeword if length of the codeword is less than 3|||
+|6.4| The system SHALL NOT allow spaces, special characters and digits while creating the codeword and all the words should be UpperCase ||
+
+
+
 
