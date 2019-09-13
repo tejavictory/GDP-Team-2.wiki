@@ -1,7 +1,7 @@
 |**S.No**|**Requirements**|**Priority**|**Use case mapping**|
 |:---:|:----:|:-----:|-----:|
 |**1**|**Functional requirements for the User Management**| | |
-|1.1|The system SHALL allow the user to Register|||
+|1.1|The system SHALL allow the user to Register||[UC1](https://github.com/tejavictory/GDP-Team-2/wiki/Use-Cases)|
 |1.2|The system SHALL verify the registered email address of the user by sending a link|||
 |1.3|The system SHALL accept the user login credentials|||
 |1.4|The system SHALL perform input validations on the user credentials|||
