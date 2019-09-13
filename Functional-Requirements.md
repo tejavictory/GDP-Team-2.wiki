@@ -19,3 +19,9 @@
 |2.4|The system SHALL display the codeword by clicking reveal button and this button replaces with codeword|||
 |2.5|The system SHALL allow the students to copy the codeword by clicking on the codeword which was revealed|||
 |2.6|The system SHALL assign the students codewords uniquely, anonymously and randomly from the codeword set|||
+|**5**|**Functional Requirements for codewords in a codeword set - Soft Rules**|||
+|5.1| The system SHALL notify the user if length of the codeword is too small or too big.|||
+|5.2| The system SHALL notify the user if the codeword is not a dictionary word |||
+|5.3| The system SHALL allow the user to see all the anagrams from the codeword set |||
+|5.4| The system SHALL notify the user to accept/remove codewords that violates the soft rules |||
+
