@@ -19,9 +19,21 @@
 |2.4|The system SHALL display the codeword by clicking reveal button and this button replaces with codeword|||
 |2.5|The system SHALL allow the students to copy the codeword by clicking on the codeword which was revealed|||
 |2.6|The system SHALL assign the students codewords uniquely, anonymously and randomly from the codeword set|||
+|**3**|**Functional requirements for an Instructor Dashboard**| | |
+|*3.1*|*The system SHALL allow the instructor to view all the courses which are created by them*|||
+|3.1.1|The system SHALL display the name of the course|||
+|3.1.2|The system SHALL display start and end survey links once they are published|||
+|3.1.3|The system SHALL display as “No Links” when start and end survey links are not published|||
+|3.1.4|The system SHALL display the number of students who acknowledged the codeword assigned in this format XX (Codewords Acknowledged)/XX (Total codewords in the set).|||
+|3.1.5|The system SHALL display edit and delete button for the courses created|||
+|*3.2*|*The system SHALL allow the instructor to create a course*|||
+|3.2.1|The system SHALL allow the instructor to enter the course name|||
+|3.2.2|The system SHALL allow the instructor to provide a start and end dates of the course which is optional and the default date should be the current date and the end date should be 4 months from the start date|||
+|3.2.3|The system SHALL allow the instructor to add the start and end survey links which are optional|||
+|3.2.4|The system SHALL allow the instructor to upload student list through a CSV file (which contains student emails separated by comma)|||
 |**5**|**Functional Requirements for codewords in a codeword set - Soft Rules**|||
-|5.1| The system SHALL notify the user if length of the codeword is too small or too big.|||
+|5.1| The system SHALL notify the user if the length of the codeword is too small or too big.|||
 |5.2| The system SHALL notify the user if the codeword is not a dictionary word |||
 |5.3| The system SHALL allow the user to see all the anagrams from the codeword set |||
-|5.4| The system SHALL notify the user to accept/remove codewords that violates the soft rules |||
+|5.4| The system SHALL notify the user to accept/remove codewords that violate the soft rules |||
 
