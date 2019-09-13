@@ -12,3 +12,10 @@
 |1.9|The system SHALL allow the user to request for instructor access|||
 |1.10|The system SHALL allow the user to logout|||
 |1.11|The system SHALL allow the user to view their dashboard on mobile which looks good on iPhone 6s|||
+|**2**|**Functional requirements for a Student Dashboard**|||
+|2.1|The system SHALL display of the courses the student is registered in|||
+|2.2|The system SHALL display the start and end survey links once the instructor publishes them|||
+|2.3|The system SHALL allow the student to access survey links once they are published|||
+|2.4|The system SHALL display the codeword by clicking reveal button and this button replaces with codeword|||
+|2.5|The system SHALL allow the students to copy the codeword by clicking on the codeword which was revealed|||
+|2.6|The system SHALL assign the students codewords uniquely, anonymously and randomly from the codeword set|||
