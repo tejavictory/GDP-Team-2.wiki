@@ -51,6 +51,16 @@
 |6.3| The system SHALL NOT accept the duplicates from the codeword set |||
 |6.4| The system SHALL NOT accept the codeword if the length of the codeword is less than 3|||
 |6.4| The system SHALL NOT allow spaces, special characters, and digits while creating the codeword and all the words should be UpperCase ||
+|**7**|**Functional requirements for an Admin Dashboard **| | |
+|7.1| The system SHOULD allow admin to add another admin.|||
+|7.2| The system SHALL allow admin to approve/reject instructor privileges to those requested |||
+|7.3| The system SHALL allow admin to delete an instructor |||
+|7.4| The system SHALL allow admin to delete students |||
+|7.4| The system SHALL NOT allow the admin to edit the courses ||
+
+
+
+
 
 
 
